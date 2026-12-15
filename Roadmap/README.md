@@ -20,19 +20,19 @@
 > [!IMPORTANT]
 > This is the **only** section that drives day-to-day work. Everything below it is reference. The roadmap is frozen for the window: no new modules, no new scope. New ideas go in the [[#🅿️ Parking Lot|Parking Lot]] and get looked at on review day, not mid-month.
 
-- **Window start:** `YYYY-MM-DD` · **Window end:** start + 26 weeks
+- **Window start:** `2026-12-07` · **Window end:** start + 26 weeks
 - **Goal (must):** pass the **🏁 Foundation Proof Gate** with evidence committed to this repo.
 - **Stretch:** Footprinting (08) and Scanning (09) on real targets with writeups.
 - **Not in this window:** everything from Module 10 onward. That is not failure, it is the plan.
 
-| Month | Focus | Proof (commit it) |
-| :---: | --- | --- |
-| 1 | 02 Linux Administration, then start 04 | Bandit 0–25, THM Linux Fundamentals, Linux admin baseline notes |
-| 2 | 04 Networking | 10 analysed PCAPs, one Scapy/socket port scanner |
-| 3 | 05 Cryptography + 06 Auth Standards | CryptoHack General 20+, JWT/OAuth lab notes |
-| 4 | 07 Web Tech + 03 Windows Admin | Windows admin baseline (needs a Windows VM, see [[#🛠️ Lab Setup\|Lab Setup]]), HTTP/Burp notes, script #3 |
-| 5 | 🏁 Foundation Proof Gate | Lab report, 3 scripts, gaps closed |
-| 6 | 🟡 08 Recon + 09 Scanning | THM Red Team Recon, Nmap room, 3 easy boxes with writeups |
+| Month | Focus                                | Proof (commit it)                                                                                   |
+| :---: | ------------------------------------ | --------------------------------------------------------------------------------------------------- |
+|   1   | 02 Linux Administration              | Bandit 0–25, THM Linux Fundamentals, Linux admin baseline notes                                     |
+|   2   | 04 Networking                        | 10 analysed PCAPs, one Scapy/socket port scanner                                                    |
+|   3   | 07 Web Tech + 05 Cryptography        | HTTP/Burp notes, CryptoHack General 20+, script #3                                                  |
+|   4   | 06 Auth Standards + 03 Windows Admin | JWT/OAuth lab notes, Windows admin baseline (needs a Windows VM, see [[#🛠️ Lab Setup\|Lab Setup]]) |
+|   5   | 🏁 Foundation Proof Gate             | Lab report, 3 scripts, gaps closed                                                                  |
+|   6   | 🟡 08 Recon + 09 Scanning            | THM Red Team Recon, Nmap room, 3 easy boxes with writeups                                           |
 
 - **Module 01** runs in the background next to college (data structures and logic design already cover part of it). Only the essentials: memory layout, stack/heap, syscalls, hex/endianness, Python. It is not a 5–8 week block.
 - **Cut from the window:** PQC, Zero Trust, Wireless/IoT scanning, "200+ OSINT techniques", *Windows Internals* book, mobile, SOC/SIEM, everything in Stage 3+.
@@ -59,48 +59,55 @@
 > [!NOTE]
 > - 🔴 Master before moving on · 🟡 Learn solid, keep moving · 🔵 Conceptual (hands-on later)
 > - **Window:** 🎯 Must · 🟡 Stretch · 🔬 Background · ⏭️ After the window
+> - **Follow the table order, not the module numbers.** Numbers are IDs and stay fixed so your stage files and links don't break.
 > - Time estimates are roadmap pace (4–6 h/day of hands-on work). See the pace table below for the real number.
+
+> [!info]- 🧭 Why this order? (Ordering Guidance)
+> - **Stage 1 (`02 → 04 → 07 → 05 → 06 → 03`):** `07` moves ahead of `06` because sessions, JWT, and OAuth rest on HTTP, cookies, and headers — learning auth before web basics makes it harder. Windows (`03`) stays last in Stage 1: lowest priority of the six, but needed before Stage Gate 1.
+> - **Stage 2 & 3 (`11` moves to Stage 3):** Module `11` (Database Security) is mostly SQLi, so it leads straight into `14` (Web App Hacking). Stage Gate 1 doesn't need it.
+> - **Stage 4 (`19 → 23 → 26 → Gate 3 → 24 → 20 → 21 → 17B → 19A → 22 → 25`):** `23` (Sniffing/Responder/NTLM relay) feeds directly into AD attacks, and `26` (Reporting) is required to pass Stage Gate 3. `17B` (Mobile) and `19A` (SOC) drop to 🟡 and move later — Mobile is a specialty, and SOC only matters before Purple Teaming (`22`), not before offense.
+> - **Stage 5 (`27B → 27 → 29 → 27C → 28 → 30`):** `27B` (Malware Analysis) comes before `27` (Offensive Dev) so you analyse malware before writing evasion code. `29` (Red Team Ops) comes before `28` (AI Red Teaming) to match the career target chain.
 
 | # | Module | Depth | Roadmap est. | Window |
 | :---: | --- | :---: | :---: | :---: |
 | 01 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 01: Fundamentals\|Fundamentals]], hardware, OS, memory, data representation, programming, PQC, Zero Trust 🆕 | 🔴 | 5–8 wks | 🔬 essentials only |
 | 02 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 02: Linux Administration\|Linux Administration]] | 🔴 | 1.5–2 wks | 🎯 |
-| 03 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 03: Windows Administration\|Windows Administration]] | 🟡 | 2–2.5 wks | 🎯 |
 | 04 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 04: Networking Fundamentals\|Networking Fundamentals]] | 🔴 | 2.5–4 wks | 🎯 |
+| 07 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 07: Web Technology Fundamentals\|Web Technology Fundamentals]], HTTP, cookies, CORS, REST | 🔴 | 1–1.5 wks | 🎯 |
 | 05 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 05: Cryptography\|Cryptography]], core concepts and attacks | 🔴 | 1.5–2 wks | 🎯 |
 | 06 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 06: Authentication Standards\|Authentication Standards]], sessions, JWT, OAuth, MFA | 🔴 | 1.5–2 wks | 🎯 |
-| 07 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 07: Web Technology Fundamentals\|Web Technology Fundamentals]], HTTP, cookies, CORS, REST | 🔴 | 1–1.5 wks | 🎯 |
+| 03 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 03: Windows Administration\|Windows Administration]] | 🟡 | 2–2.5 wks | 🎯 |
 | 🏁 | [[Cyber-Security/Roadmap/Stage-1_Foundation#🏁 Foundation Proof Gate\|Foundation Proof Gate]]: 10 PCAPs, admin baselines, 3 scripts, lab report | — | — | 🎯 |
 | 08 | [[Cyber-Security/Roadmap/Stage-2_Offense-I#Module 08: Footprinting & Reconnaissance\|Footprinting & Reconnaissance]] + Advanced OSINT 🆕 | 🔴 | 1.5–2 wks | 🟡 |
 | 09 | [[Cyber-Security/Roadmap/Stage-2_Offense-I#Module 09: Scanning\|Scanning]] + Wireless & IoT 🆕 | 🔴 | 1.5 wks | 🟡 |
 | 10 | [[Cyber-Security/Roadmap/Stage-2_Offense-I#Module 10: Enumeration\|Enumeration]] | 🔴 | 1.5 wks | ⏭️ first up |
-| 11 | [[Cyber-Security/Roadmap/Stage-2_Offense-I#Module 11: Database Security\|Database Security]] | 🟡 | 1.5–2 wks | ⏭️ |
 | 12 | [[Cyber-Security/Roadmap/Stage-2_Offense-I#Module 12: Password Cracking & Hash Analysis\|Password Cracking & Hash Analysis]] | 🔴 | 1 wk | ⏭️ |
 | 13 | [[Cyber-Security/Roadmap/Stage-2_Offense-I#Module 13: System Hacking & Initial Compromise\|System Hacking & Initial Compromise]] | 🔴 | 4–5 wks | ⏭️ |
 | 🏁 | [[Cyber-Security/Roadmap/Stage-2_Offense-I#🏁 Stage Gate 1 — Host Dominance & Privilege Escalation\|Stage Gate 1]]: root a box, dump and crack a hash, escalate privileges | — | — | ⏭️ |
+| 11 | [[Cyber-Security/Roadmap/Stage-2_Offense-I#Module 11: Database Security\|Database Security]] (moved here: it is SQLi, so it leads into web hacking) | 🟡 | 1.5–2 wks | ⏭️ |
 | 14 | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 14: Web Application Hacking\|Web Application Hacking]], SQLi, XSS, SSRF, IDOR, XXE | 🔴 | 2–3 wks | ⏭️ |
 | 15 | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 15: Session Hijacking & Token Attacks\|Session Hijacking & Token Attacks]] | 🔴 | 1 wk | ⏭️ |
 | 16 | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 16: Web Server Hacking\|Web Server Hacking]] | 🔴 | 1 wk | ⏭️ |
 | 17 | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 17: API Security\|API Security]] | 🔴 | 1 wk | ⏭️ |
-| 17B | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 17B: Mobile Application Security\|Mobile Application Security]] 🆕 | 🔴 | 1–1.5 wks | ⏭️ |
 | 18 | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 18: Bug Bounty Methodology\|Bug Bounty Methodology]] | 🔴 | 1–2 wks | ⏭️ |
 | ∥ | Parallel tracks, absorb, never block: [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Side-Track A: Detection Engineering & SOC Operations\|Detection]], [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Side-Track B: IDS, Firewalls, and Honeypots\|IDS/Honeypots]], [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Side-Track C: Cyber Threat Intelligence (CTI) & Attack Surface Management\|CTI/OSINT]] | 🟡 | ongoing | ⏭️ |
 | 🏁 | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#🏁 Stage Gate 2 — Web Application Security Gate\|Stage Gate 2]]: 3+ writeups, OWASP Top 10, privesc demonstrated | — | — | ⏭️ |
 | 19 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 19: Active Directory & Entra ID\|Active Directory & Entra ID]] | 🔴 | 2–3 wks | ⏭️ |
-| 19A | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 19A: SOC & Security Operations\|SOC & Security Operations]] 🆕 | 🔴 | 2–3 wks | ⏭️ |
+| 23 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 23: Sniffing & Spoofing\|Sniffing & Spoofing]] (moved up: Responder and NTLM relay feed straight into AD attacks) | 🟡 | 1 wk | ⏭️ |
+| 26 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 26: Pentest Methodologies & Report Writing\|Pentest Methodologies & Report Writing]] (moved up: Gate 3 needs a professional report) | 🔴 | 1 wk | ⏭️ |
+| 🏁 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#🏁 Stage Gate 3 — Enterprise Domain Compromise & Reporting\|Stage Gate 3]]: AD domain attack, BloodHound exports, professional report | — | — | ⏭️ |
+| 24 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 24: Social Engineering\|Social Engineering]] | 🟡 | 1 wk | ⏭️ |
 | 20 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 20: Cloud Computing\|Cloud Computing]] | 🔴 | 2–3 wks | ⏭️ |
 | 21 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 21: Container & Orchestration Security\|Container & Orchestration Security]] + Supply Chain 🆕 | 🔴 | 1 wk | ⏭️ |
+| 17B | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 17B: Mobile Application Security\|Mobile Application Security]] 🆕 (moved back: specialty, not core for entry-level pentest) | 🟡 | 1–1.5 wks | ⏭️ |
+| 19A | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 19A: SOC & Security Operations\|SOC & Security Operations]] 🆕 (moved back: needed before purple teaming, not before offense) | 🟡 | 2–3 wks | ⏭️ |
 | 22 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 22: Adversary Emulation & Purple Teaming\|Adversary Emulation & Purple Teaming]] | 🔴 | 1 wk | ⏭️ |
-| 23 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 23: Sniffing & Spoofing\|Sniffing & Spoofing]] | 🟡 | 1 wk | ⏭️ |
-| 24 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 24: Social Engineering\|Social Engineering]] | 🟡 | 1 wk | ⏭️ |
 | 25 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 25: Malware & Weaponization (Conceptual)\|Malware & Weaponization]] (conceptual) | 🔵 | 1 wk | ⏭️ |
-| 26 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 26: Pentest Methodologies & Report Writing\|Pentest Methodologies & Report Writing]] | 🔴 | 1 wk | ⏭️ |
-| 🏁 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#🏁 Stage Gate 3 — Enterprise Domain Compromise & Reporting\|Stage Gate 3]]: AD domain attack, BloodHound exports, professional report | — | — | ⏭️ |
+| 27B | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27B: Malware Analysis\|Malware Analysis]] 🆕 (before 27: understand malware before building evasion) | 🔴 | 3–4 wks | ⏭️ |
 | 27 | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27: Offensive Development & Tooling\|Offensive Development & Tooling]] | 🔴 | 4–6 wks | ⏭️ |
-| 27B | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27B: Malware Analysis\|Malware Analysis]] 🆕 | 🔴 | 3–4 wks | ⏭️ |
+| 29 | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 29: Red Team Operations & Tradecraft\|Red Team Operations & Tradecraft]] | 🔴 | 2–3 wks | ⏭️ |
 | 27C | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27C: Vulnerability Research & Fuzzing\|Vulnerability Research & Fuzzing]] 🆕 | 🔴 | 2–3 wks | ⏭️ |
 | 28 | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 28: AI & LLM Red Teaming\|AI & LLM Red Teaming]] | 🔴 | 4–6 wks | ⏭️ |
-| 29 | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 29: Red Team Operations & Tradecraft\|Red Team Operations & Tradecraft]] | 🔴 | 2–3 wks | ⏭️ |
 | 30 | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 30: Proof of Work & Career Portfolio\|Proof of Work & Career Portfolio]] | 🔴 | ongoing | ⏭️ |
 | 🏁 | [[Cyber-Security/Roadmap/Stage-5_Specialized#🏁 Final Gate — Mastery & Career Validation\|Final Gate]]: custom C2, published research, reports, OSCP | — | — | ⏭️ |
 
@@ -246,6 +253,44 @@ Tools, reading and checkpoints per module. Open the stage you're in.
 
 ---
 
+### 🎯 Practice Platforms — Tiered List
+
+#### Beginner
+
+| Platform | Notes |
+| ---------- | ------- |
+| [TryHackMe](https://tryhackme.com) ✓ | Daily anchor — guided rooms, good for concept introduction |
+| [OverTheWire: Bandit → Natas](https://overthewire.org/wargames/) ✓ | Linux fundamentals and web basics via wargames |
+| [picoCTF / picoGym](https://picoctf.org) ✓ | Small, accessible CTF challenges across categories |
+| [Hacker101 CTF](https://ctf.hacker101.com) ✓ | Good first web-hacking flags, HackerOne-linked |
+| [CTFlearn](https://ctflearn.com) | Small easy challenges across categories — low friction entry |
+
+#### Intermediate
+
+| Platform | Notes |
+| ---------- | ------- |
+| [HTB Starting Point → easy/medium retired boxes](https://hackthebox.com) ✓ | Unguided boxes, closer to real work |
+| [PortSwigger Web Security Academy](https://portswigger.net/web-security) ✓ | Best web training that exists — free, lab-driven, no hand-holding |
+| [Root-Me](https://root-me.org) ✓ | Broad category coverage, good for gaps |
+| [CryptoHack](https://cryptohack.org) ✓ | Crypto fundamentals via practical challenges |
+| [pwn.college](https://pwn.college) ✓ | Binary exploitation — structured belt progression |
+| [PentesterLab](https://pentesterlab.com) ✓ | Web + code review focus |
+| [Proving Grounds Play (OffSec)](https://www.offsec.com/labs/) | OSCP-style boxes, a few free per day |
+| [HackMyVM / Vulnyx](https://hackmyvm.eu) | VulnHub-style downloadable VMs, newer stock |
+| [CyberDefenders](https://cyberdefenders.org) ✓ | Blue team and forensics labs |
+
+#### Advanced
+
+| Platform | Notes |
+| ---------- | ------- |
+| [HTB hard/insane boxes + Pro Labs](https://hackthebox.com) ✓ | Pro Labs for full AD attack chains |
+| [ROP Emporium](https://ropemporium.com) / [Exploit Education](https://exploit.education) / [pwnable.kr](https://pwnable.kr) ✓ | Binary exploitation depth |
+| [pwnable.tw](https://pwnable.tw) | Hard pwn — no hints, no scaffolding |
+| [Crackmes.one](https://crackmes.one) | Reverse engineering challenges |
+| [Live CTFs via CTFtime](https://ctftime.org) ✓ | The real test — no hints, real competition |
+| [Google CTF and Hackropole archives](https://goo.gle/ctf) | Past hard CTF challenges with writeups |
+
+
 ## 🗂️ Reference Material
 
 - **Stage topic breakdown** (full technical scope per module): [[Cyber-Security/Roadmap/Topic-Breakdown|Topic Breakdown]]. Moved out of this file so the README stays a dashboard.
@@ -259,5 +304,4 @@ Tools, reading and checkpoints per module. Open the stage you're in.
 New topics, tools and "this would be cool" ideas go here. Reviewed on monthly review day only.
 
 - [ ] *(empty)*
-
 ---

@@ -14,6 +14,11 @@ tags: [web, overthewire, natas]
 | Username   | natas0                                   |
 | Password   | natas0                                   |
  
+
+## key chanllenge 
+- just a basic challenge to get familar with the natas website 
+- it is not a CTF style challenge
+
 ## Steps
 1. opened firefox and entered url and it asked for username password
 2. entered username and password and i was logged in

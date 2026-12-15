@@ -1,4 +1,3 @@
-********
 # Stage 1 — Foundation
 
 ---
@@ -78,6 +77,7 @@
   - [[#Topic 5: Storage & Filesystem (Linux) — 🔬 Practical|Topic 5: Storage & Filesystem (Linux)]]
   - [[#Topic 6: Security Hardening (Linux) — 🔬 Practical|Topic 6: Security Hardening (Linux)]]
   - [[#Lab Progression (Linux)|Lab Progression (Linux)]]
+  - [[#Linux Lab Practice Guidance|Linux Lab Practice Guidance]]
 - [[#Module 03: Windows Administration|Module 03: Windows Administration]]
   - [[#Topic 1: User & Access Management (Windows) — 🔬 Practical|Topic 1: User & Access Management (Windows)]]
   - [[#Topic 2: System Management (Windows) — 🔬 Practical|Topic 2: System Management (Windows)]]
@@ -86,6 +86,7 @@
   - [[#Topic 5: Active Directory Concepts (Prerequisite for Module 19) — 🧠 Conceptual|Topic 5: Active Directory Concepts (Prerequisite for Module 19)]]
   - [[#Topic 6: Windows Identity & Kerberos Protocol Foundations (Critical Prerequisite for Module 19) — 🧠 Conceptual|Topic 6: Windows Identity & Kerberos Protocol Foundations (Critical Prerequisite for Module 19)]]
   - [[#Lab Progression (Windows)|Lab Progression (Windows)]]
+  - [[#Windows Admin Lab Practice Guidance|Windows Admin Lab Practice Guidance]]
   - [[#macOS Security Awareness (Supplemental)|macOS Security Awareness (Supplemental)]]
 - [[#Module 04: Networking Fundamentals|Module 04: Networking Fundamentals]]
   - [[#Layer 1: Physical (The Hardware Surface) — 🧠 Conceptual|Layer 1: Physical (The Hardware Surface)]]
@@ -96,6 +97,7 @@
   - [[#Lab Progression & Professional Development (2026 Red Team Focus)|Lab Progression & Professional Development (2026 Red Team Focus)]]
   - [[#Automation & Programmability|Automation & Programmability]]
   - [[#PCAP Analysis — Systematic Methodology|PCAP Analysis — Systematic Methodology]]
+  - [[#Networking Lab Practice Guidance|Networking Lab Practice Guidance]]
 - [[#Module 05: Cryptography|Module 05: Cryptography]]
   - [[#Topic 1: Core Concepts & Algorithms — 🧠 Conceptual|Topic 1: Core Concepts & Algorithms]]
   - [[#Topic 2: Secure Communication (Data in Transit) — 🧠 Conceptual|Topic 2: Secure Communication (Data in Transit)]]
@@ -104,6 +106,7 @@
   - [[#Topic 5: Cryptographic Attacks & Weaknesses — 🧠 Conceptual|Topic 5: Cryptographic Attacks & Weaknesses]]
   - [[#Topic 6: Post-Quantum Cryptography (PQC) — 🧠 Conceptual|Topic 6: Post-Quantum Cryptography (PQC)]]
   - [[#Lab Progression (Cryptography)|Lab Progression (Cryptography)]]
+  - [[#Cryptography Lab Practice Guidance|Cryptography Lab Practice Guidance]]
 - [[#Module 06: Authentication Standards|Module 06: Authentication Standards]]
   - [[#Topic 1: Session-Based Authentication — 🧠 Conceptual|Topic 1: Session-Based Authentication]]
   - [[#Topic 2: Token-Based Authentication & JWT — 🧠 Conceptual|Topic 2: Token-Based Authentication & JWT]]
@@ -113,6 +116,7 @@
   - [[#Topic 6: Multi-Factor Authentication (MFA) Types & Weaknesses — 🧠 Conceptual|Topic 6: Multi-Factor Authentication (MFA) Types & Weaknesses]]
   - [[#Topic 7: Zero Trust Architecture (ZTA) — 🧠 Conceptual|Topic 7: Zero Trust Architecture (ZTA)]]
   - [[#Lab Progression (Module 06: Authentication Standards)|Lab Progression (Module 06: Authentication Standards)]]
+  - [[#Auth Standards Lab Practice Guidance|Auth Standards Lab Practice Guidance]]
   - [[#🏆 Stage 1 Capstone Project|🏆 Stage 1 Capstone Project]]
   - [[#🧭 Stage 1 Reflection & Competency Check|🧭 Stage 1 Reflection & Competency Check]]
 - [[#Module 07: Web Technology Fundamentals|Module 07: Web Technology Fundamentals]]
@@ -122,6 +126,7 @@
   - [[#Topic 4: Web Authentication Patterns — 🧠 Conceptual|Topic 4: Web Authentication Patterns]]
   - [[#Topic 5: REST APIs, JSON & Modern Web Architecture — 🧠 Conceptual|Topic 5: REST APIs, JSON & Modern Web Architecture]]
   - [[#Lab Progression (Module 07: Web Technology Fundamentals)|Lab Progression (Module 07: Web Technology Fundamentals)]]
+  - [[#Web Security Lab Practice Guidance|Web Security Lab Practice Guidance]]
 - [[#🛠️ Stage 1 Mini Projects|🛠️ Stage 1 Mini Projects]]
   - [[#Project 1 — Password Strength Checker|Project 1 — Password Strength Checker]]
   - [[#Project 2 — Password Generator|Project 2 — Password Generator]]
@@ -1630,6 +1635,34 @@ _Stage 1 — Foundation | Prerequisite: OS Internals | This module teaches the L
 | 6 | Set up LVM, create/extend logical volumes | Screenshot of lvm commands and df output |
 | 7 | Enable SELinux/AppArmor, troubleshoot a denied operation | Audit log analysis + policy fix document |
 
+### Linux Lab Practice Guidance
+
+> [!NOTE]
+> **Two Corrections Before Starting:**
+> - **`pwn.college` Linux Luminarium** is not the deepest option — the platform itself says it's very introductory and tells people already comfortable in Linux to skip it. Use **only** the `permissions`, `processes`, and `shenanigans` parts.
+> - **SadServers** has paid scenarios as well as free ones. The free ones require an email signup, and each scenario shows its access level.
+
+**Order to work through:**
+1. **[THM Linux Fundamentals 1–3](https://tryhackme.com/module/linux-fundamentals)** — Quick and fills any gaps. Do it in **week 1**.
+2. **[OverTheWire Bandit](https://overthewire.org/wargames/bandit/) 0–25** — Daily filler through **weeks 1–3**. After each level, write down which concept it used.
+3. **[cmdchallenge.com](https://cmdchallenge.com/)** — Optional drills for pipes, `grep`, `find`, and `awk`. Do it only if Bandit feels shaky on text processing.
+4. **`pwn.college` (pick only these three modules, weeks 2–3 — skim or skip the basics):**
+   - [Permissions](https://pwn.college/linux-luminarium/permissions)
+   - [Processes and jobs](https://pwn.college/linux-luminarium/processes/)
+   - [Shenanigans](https://pwn.college/linux-luminarium/shenanigans)
+5. **[SadServers scenarios](https://sadservers.com/scenarios)** — Main administration practice from **weeks 3–4 onward**. Filter by *Linux & Bash*, *systemd*, *networking*, *storage*, *SSH*, and *cron*, and pick the free ones. Aim for **2 a week**.
+6. **[OverTheWire Leviathan](https://overthewire.org/wargames/leviathan/)** — Do it right after Bandit 25. It teaches `ltrace` and `strace` thinking.
+7. **HTB Academy Linux Fundamentals** — Optional structured text and lab. Search for it on Academy, since some modules are paywalled and free coverage should be checked first.
+8. **RHCSA exam objectives (`redhat.com`)** — Don't take the exam. Use the objectives as a *"can I do this blind?"* checklist. Search for `"RHCSA EX200 exam objectives"`.
+
+> [!WARNING]
+> **Don't touch these yet:**
+> - **[THM Linux PrivEsc](https://tryhackme.com/room/linuxprivesc)** belongs to **Module 13**, not now.
+> - **Natas** is a web module, so save it for **Module 07**.
+
+> [!TIP]
+> **Treat steps 1–6 as a menu, not a checklist.** Your [[Cyber-Security/Roadmap/README#⏱️ Daily Protocol\|Daily Protocol]] still decides the order: THM room first, Bandit if time is left, SadServers on a lab-heavy day.
+
 > [!IMPORTANT]
 > **Move-On Gate:** I can create users, manage services, configure networking, read logs, and harden a Linux system from scratch without referring to documentation for basic commands.
 
@@ -1829,6 +1862,64 @@ _Stage 1 — Foundation | Prerequisite: OS Internals | This module teaches Windo
 | 5 | Enable Advanced Audit Policy + Sysmon, generate logon events | Event log analysis (identify 4624, 4625, 4688 events) |
 | 6 | Configure Windows Firewall rules via PowerShell | Exported firewall ruleset |
 | 7 | Write PowerShell script to audit AD: list all admins, find stale accounts, export report | Working .ps1 script + CSV output |
+
+### Windows Admin Lab Practice Guidance
+
+> [!NOTE]
+> Labs are ordered **easiest first**. Check the lock icon on TryHackMe rooms, since free and premium status changes.
+
+#### Hosted Labs *(No Setup)*
+
+| Topic | Where to practice |
+| --- | --- |
+| Windows basics, CLI, PowerShell | **TryHackMe**: *Windows Fundamentals 1–3*, *Windows PowerShell*, *Windows Command Line* *(skip any that are locked)*. |
+| Active Directory basics | **TryHackMe**: *Active Directory Basics*, Windows Server fundamentals-style rooms, then *Windows Internals* *(skip locked ones)*. |
+| PowerShell as a language | **[PowerShell Practice on Microsoft Learn](https://learn.microsoft.com/training/paths/get-started-windows-powershell/)**: free modules with a sandbox in the browser. |
+| Server admin (AD, DNS, DHCP, GPO) | **Microsoft Learn** training paths for Windows Server, plus a free Azure account sandbox where offered. |
+| Wargame style | [OverTheWire](https://overthewire.org/wargames/) is Linux-only, so skip it here. Use **TryHackMe** and **HTB Academy** (*Windows Fundamentals*, *Introduction to Active Directory*; check free sections). |
+| Windows security basics | **Blue Team Labs Online** and **CyberDefenders** *(free Windows event log and forensics challenges)*. |
+
+#### Local Tools on Your Fedora Machine
+
+Windows can't run natively on Fedora, so use VMs:
+
+```bash
+# KVM/libvirt stack for Windows guests
+sudo dnf install @virtualization virt-manager
+```
+
+- **Free Windows VMs:** download the **Windows 11** or **Windows Server 2022** evaluation ISO from the Microsoft Evaluation Center (180-day trial, legal and free). Install it in KVM with the `virtio` drivers.
+- **Build an Active Directory lab:**
+  - **VM 1:** Windows Server, promoted to Domain Controller (AD DS, DNS).
+  - **VM 2:** Windows 11, joined to the domain.
+  - Put both on the same KVM virtual network from your **Module 04** lab.
+- **Practice in the lab:**
+  - Create users, groups, and OUs.
+  - Set a GPO (password policy, a mapped drive).
+  - Configure DHCP and DNS records.
+  - Share a folder and set NTFS and share permissions.
+- **PowerShell:** do the same tasks with `New-ADUser`, `Get-ADGroupMember`, `Get-EventLog`, and `Get-Service`. PowerShell also runs on Fedora (`dnf install powershell` via Microsoft's repo) for syntax practice.
+- **Event logs:** break something on purpose (wrong password logins) and find the Event IDs (`4624`, `4625`, `4720`) in Event Viewer.
+- **Snapshots:** take a snapshot before each experiment so you can roll back.
+
+#### Suggested Order
+
+1. **TryHackMe Windows Fundamentals 1–3** and the **Command Line** room.
+2. **PowerShell basics on Microsoft Learn**, then repeat the tasks in a **Windows 11 VM**.
+3. Build the **Windows Server VM**, promote it to a **DC**, and join the **Windows 11 VM**.
+4. **Users, groups, GPO, DHCP, DNS, and permissions** in your lab.
+5. **TryHackMe Active Directory Basics**, then event log challenges on **CyberDefenders** as a gap check.
+
+#### Per Lab
+
+- Write a short note: what you configured, the command or GUI path, and how you verified it.
+- Keep your PowerShell scripts (bulk user creation, log queries) in the repo as **Proof Gate** material.
+
+> [!WARNING]
+> **Don't do these yet:**
+> - Skip **AD attacks** (Kerberoasting, BloodHound, pass-the-hash) until the admin side feels natural.
+> - **Don't use cracked or unlicensed Windows ISOs.** The evaluation ISOs are free and enough.
+> - Only test in your own VMs and the labs above — **never** real company networks.
 
 > [!IMPORTANT]
 > **Move-On Gate:** I can set up a Windows domain from scratch, create users/groups/GPOs, read Event Viewer logs to identify suspicious activity, and write basic PowerShell automation scripts without referring to documentation for core tasks.
@@ -2703,7 +2794,7 @@ _Stage 1 — Foundation | Prerequisite: OS Internals | This module teaches Windo
 
 _Purpose: Develop a repeatable, professional workflow for capturing, filtering, dissecting, and documenting network evidence from PCAP files. This is one of the most high-leverage skills in both offensive (recon, credential capture, MITM validation) and defensive (incident response, network forensics) security._
 
-**Wireshark Fundamentals:**
+**Wireshark,tcpdump,Tshark Fundamentals:**
 
 - [ ] **Display Filter Syntax (BPF vs Wireshark):** Understand that Wireshark uses its own display filter language separate from BPF (Berkeley Packet Filter) capture filters. Key display filters:
   - `ip.addr == 192.168.1.1` — filter by IP
@@ -2717,7 +2808,7 @@ _Purpose: Develop a repeatable, professional workflow for capturing, filtering, 
   - `smb2 || ntlmssp` — catch SMB/NTLM traffic
   - `http.authheader || ftp.request.command == "PASS"` — catch cleartext credentials
 
-- [ ] **Capture Filters (tcpdump/tshark):** Use BPF syntax at capture time to reduce file size:
+- [ ] **Capture Filters (tcpdump):** Use BPF syntax at capture time to reduce file size:
   - `tcpdump -i eth0 -w capture.pcap` — capture all traffic
   - `tcpdump -i eth0 port 80 or port 443 -w web.pcap` — web traffic only
   - `tcpdump -i eth0 host 192.168.1.100 -w target.pcap` — single host
@@ -2787,6 +2878,25 @@ _Purpose: Develop a repeatable, professional workflow for capturing, filtering, 
 | 8 | DHCP DORA (Discover/Offer/Request/Acknowledge) | `bootp` | DORA sequence diagram |
 | 9 | NAT in action (pre/post translation addresses) | `ip.addr` | Before/after NAT IP comparison |
 | 10 | Firewall drop (no response to SYN) | `tcp.flags.syn==1` | Open vs filtered vs closed port evidence |
+
+### Networking Lab Practice Guidance
+
+#### Lab Sites by Step
+
+| Step | Where to practice |
+| :--- | --- |
+| **Subnetting** | [subnetipv4.pages.dev](https://subnetipv4.pages.dev/) (drills), plus the Practical Networking videos |
+| **Traffic analysis** | TryHackMe Wireshark 101, Wireshark Sample Captures, Malware-Traffic-Analysis |
+| **Blue team PCAPs** | CyberDefenders and Blue Team Labs Online *(both have free network forensics challenges)* |
+| **Cleartext credentials** | picoCTF forensics *(packet capture challenges)*, plus the FTP/Telnet/HTTP captures in the Wireshark samples |
+| **Hosted learning** | Hack The Box Academy — *"Network Traffic Analysis"* is a good module *(check which sections are free)* |
+
+#### Free Labs You Can Run on Your Own Fedora Machine
+
+- **KVM virtual networks + `ip netns`** *(already in your plan)* — This is the best one.
+- **Containerlab or Kathara** — Container-based network emulators for building multi-router topologies, with no VM overhead.
+- **Mininet** — Quick virtual networks, good for watching traffic with `tcpdump`.
+- **GNS3** — Heavier, but runs real router images if you ever want Cisco-like labs.
 
 > [!IMPORTANT]
 > **Move-On Gate:** I can open any unknown PCAP file and within 5 minutes identify: the top protocols present, the most active conversations, whether cleartext credentials are visible, and whether any anomalous patterns exist. I can write a 1-page network event summary from a PCAP without assistance.
@@ -3093,6 +3203,62 @@ _Purpose: Develop a repeatable, professional workflow for capturing, filtering, 
 - [ ] **Certificate Transparency Lab:** Use `crt.sh` to enumerate all certificates ever issued for a domain you own or a lab domain. Identify: subdomain patterns, issuing CAs, historical certificates that reveal old infrastructure. Document 3 subdomains found exclusively via CT logs that are not discoverable via DNS brute-force.
 - [ ] **Post-Quantum Awareness:** Document NIST PQC primitives (ML-KEM, ML-DSA, SLH-DSA), hybrid deployment model, and crypto-agility migration risk. Run `openssl s_client -connect` against a modern server and identify whether `X25519MLKEM768` appears in the KeyShare group list.
 
+### Cryptography Lab Practice Guidance
+
+> [!NOTE]
+> Labs are ordered **easiest first**. Check the lock icon on TryHackMe rooms, since free and premium status changes.
+
+#### Hosted Labs *(No Setup)*
+
+| Topic | Where to practice |
+| --- | --- |
+| Everything, as a game | **[CryptoHack](https://cryptohack.org/)**: free, and the best crypto lab site. Structured courses (General, Mathematics, Symmetric Ciphers, RSA, Hash Functions, Diffie-Hellman) with auto-checked flags. Make this your main lab. |
+| Classical ciphers, wargame style | **[OverTheWire Krypton](https://overthewire.org/wargames/krypton/)**: 8 levels (Caesar, Vigenère and more). Works like Bandit and Natas, so it's a gentle start. |
+| Attacking real implementations | **[Cryptopals](https://cryptopals.com/)**: 8 sets of coding challenges. Set 1 and 2 (XOR, AES-ECB, CBC, padding oracle) are the most useful. Harder than CryptoHack, so start it after the first CryptoHack courses. |
+| Mixed CTF crypto | **picoCTF** (Cryptography category), **Root-Me** (Cryptanalysis), and **CTFlearn**. |
+| Guided rooms | **TryHackMe**: *Crypto 101*, *Hashing - Crypto 101*, *John The Ripper*, *Public Key Cryptography Basics* *(skip any that are locked)*. |
+
+#### Local Tools on Your Fedora Machine
+
+```bash
+# Python libraries
+pip install --user pycryptodome cryptography gmpy2 sympy
+
+# Hash cracking
+sudo dnf install john hashcat
+
+# Encoding, XOR, and a lot more in the browser: https://gchq.github.io/CyberChef
+```
+
+- **OpenSSL practice:** generate keys, make a self-signed cert, encrypt a file with AES, and sign and verify a file:
+  ```bash
+  openssl genrsa -out key.pem 2048
+  openssl req -x509 -new -key key.pem -out cert.pem -days 30
+  openssl enc -aes-256-cbc -pbkdf2 -in msg.txt -out msg.enc
+  ```
+- **Hash cracking lab:** make your own MD5, SHA-1, and bcrypt hashes of weak passwords, then crack them with `john` or `hashcat` and `rockyou.txt`. This shows why hash choice matters.
+- **TLS in Wireshark:** in your Module 04 lab, capture a TLS handshake and find the `ClientHello`, the chosen cipher suite, and the certificate exchange. This connects networking and crypto.
+- **RsaCtfTool ([GitHub](https://github.com/RsaCtfTool/RsaCtfTool)):** run it against weak RSA keys *after* you've done the CryptoHack RSA course, so you understand what it automates.
+
+#### Suggested Order
+
+1. **Krypton levels 1–4**, then **CryptoHack's General and Mathematics** courses.
+2. **CryptoHack Symmetric Ciphers and Hash Functions**, with **Cryptopals Set 1** on the side.
+3. **TryHackMe Hashing and John The Ripper**, then your own hash-cracking lab.
+4. **CryptoHack RSA and Diffie-Hellman**, then the **TLS capture in Wireshark**.
+5. **Cryptopals Set 2** (CBC, padding oracle) once you're comfortable with Python.
+
+#### Per Lab
+
+- Write a short note: the weakness, how the attack works, and the fix.
+- Keep your solver scripts in the repo as **Proof Gate** material. **Don't commit actual flags.**
+
+> [!WARNING]
+> **Don't do these yet:**
+> - Skip elliptic curves and lattice attacks until the RSA and AES basics are solid.
+> - **Don't implement your own crypto** for anything real. Use these labs to break things, not to build production code.
+> - Only crack hashes and attack keys that you made yourself or that belong to a lab.
+
 > [!IMPORTANT]
 > **Move-On Gate:** I can explain what was encrypted, what was authenticated, what was signed, and what failed when trust broke. I can read a TLS cipher suite string and explain each component. I can create a local CA, issue a signed certificate, and verify the chain. I can explain why AES-ECB is insecure without looking it up.
 
@@ -3339,6 +3505,62 @@ _Purpose: Understand how modern applications establish and maintain identity. Un
 | 4 | Generate and examine an ID token — verify issuer, audience, expiry, and signature using the JWKS URI | Validation script + analysis notes |
 | 5 | Build a local Flask API secured with JWT — intentionally break it three ways (alg:none, expired token accepted, weak HMAC secret) and document each | Broken API code + analysis report |
 
+### Auth Standards Lab Practice Guidance
+
+> [!NOTE]
+> Labs are ordered **easiest first**. Check the lock icon on TryHackMe rooms, since free and premium status changes.
+
+#### Hosted Labs *(No Setup)*
+
+| Topic | Where to practice |
+| --- | --- |
+| Passwords, brute force, 2FA, session bugs | **[PortSwigger Authentication labs](https://portswigger.net/web-security/authentication)**: free, with Apprentice and Practitioner levels. Start here. |
+| OAuth 2.0 and OIDC flaws | **[PortSwigger OAuth labs](https://portswigger.net/web-security/oauth)**: covers `redirect_uri` abuse, missing `state`, and implicit-flow mistakes. |
+| JWT attacks | **[PortSwigger JWT labs](https://portswigger.net/web-security/jwt)**: `alg: none`, weak secrets, header injection, and key confusion. |
+| Understanding the flows | **[OAuth 2.0 Playground](https://www.oauth.com/playground/)** and **[jwt.io](https://jwt.io/)**: step through a real authorization code flow and decode tokens by hand. |
+| Mixed CTF auth challenges | **Root-Me** (JSON Web Token challenges), **picoCTF** (Web Exploitation), and **Hacker101 CTF**. |
+| Guided rooms | **TryHackMe**: *Authentication Bypass*, *Broken Authentication*, *JWT Security*, *OAuth Vulnerabilities* *(skip any that are locked)*. |
+| Extra practice | **PentesterLab** (free JWT exercises) and **HTB Academy** (authentication-related modules; check which sections are free). |
+
+#### Local Tools on Your Fedora Machine
+
+```bash
+# Juice Shop: has JWT, broken auth and password challenges
+podman run -d --name juice -p 3000:3000 docker.io/bkimminich/juice-shop
+
+# WebGoat: includes JWT lessons
+podman run -d --name webgoat -p 8080:8080 docker.io/webgoat/webgoat
+
+# JWT tooling
+pip install --user pyjwt jwt_tool
+sudo dnf install hashcat john
+```
+
+- **Burp JWT Editor extension:** install it from the BApp Store to edit and re-sign tokens in Repeater.
+- **Crack a weak JWT secret:** make your own HS256 token with a weak secret, then crack it with `hashcat -m 16500` and `rockyou.txt`.
+- **Build a mini auth app:** write a small Flask or Node app with login, cookie sessions, and JWT. Break it with Burp, then fix it — this is the lab that makes it stick.
+- **Run your own identity provider:** start **Keycloak** with `podman` and put a test app behind it, so you can watch a real OAuth/OIDC flow in Burp and Wireshark.
+- **Cookie flags:** check `HttpOnly`, `Secure`, and `SameSite` in DevTools on your own apps.
+
+#### Suggested Order
+
+1. **PortSwigger Authentication Apprentice labs**, with the **OAuth 2.0 Playground** to learn the flow.
+2. Decode tokens in **jwt.io** and **CyberChef**, then do the **PortSwigger JWT Apprentice labs**.
+3. **PortSwigger OAuth labs**, following `redirect_uri`, `state`, and `code` in Burp.
+4. **Juice Shop** auth and JWT challenges, then the **TryHackMe** rooms as a gap check.
+5. Build and break your own **Flask or Keycloak** lab, then do the **Practitioner** labs.
+
+#### Per Lab
+
+- Write a short note: the flaw, the payload, and the fix.
+- Keep your scripts (JWT forging, brute force against your own app) in the repo as **Proof Gate** material. **Don't commit real tokens or secrets.**
+
+> [!WARNING]
+> **Don't do these yet:**
+> - Skip **SAML** and **Kerberos** attacks until the web-based ones feel easy.
+> - **Don't build your own auth system** for anything real. Use these labs to break things and learn the fixes.
+> - Only test your own apps and the labs above — **never** real login systems.
+
 > [!IMPORTANT]
 > **Move-On Gate:** I can explain the difference between a session cookie, an opaque access token, and a JWT. I can trace the OAuth 2.0 Authorization Code flow step-by-step. I can decode a JWT and identify what is and is not protected. I can explain why FIDO2 defeats phishing but TOTP does not.
 
@@ -3424,11 +3646,16 @@ _Understand the web from the ground up — how browsers communicate with servers
 - [ ] **HTTP Request Anatomy:** Understand the structure of an HTTP request — **request line (method, URI, HTTP version)**, **headers (Host, User-Agent, Content-Type, Authorization, Cookie)**, and **body** (for POST/PUT). Know that HTTP is a **stateless, text-based, application-layer protocol** running over TCP (port 80) or TLS (port 443).
 
 - [ ] **HTTP Methods:** Know the semantic purpose and security implications of each method:
-  - **GET** — retrieves data; parameters visible in URL; should have no side effects
-  - **POST** — submits data; body-encoded; creates resources or triggers actions
-  - **PUT / PATCH / DELETE** — update/modify/remove resources; require proper authorization controls
-  - **OPTIONS** — reveals allowed methods (CORS pre-flight); reveals server capabilities
-  - **HEAD** — identical to GET but returns only headers (useful for reconnaissance)
+  - **`GET`** — Retrieves data from a server; parameters are often visible in the URL; should not modify server state (no side effects).
+  - **`HEAD`** — Similar to `GET` but returns only response headers, without the response body; useful for checking resource availability, server information, and reconnaissance.
+  - **`POST`** — Submits data to a server, typically through the request body; commonly used to create resources, submit forms, or trigger server-side actions.
+  - **`PUT`** — Creates or completely replaces a resource at a specified URL; generally replaces the entire resource representation.
+  - **`PATCH`** — Partially updates an existing resource without replacing the entire resource.
+  - **`DELETE`** — Requests the removal of a specified resource; requires proper authorization controls.
+  - **`OPTIONS`** — Requests information about the communication options supported by a server or resource; can reveal allowed HTTP methods and is commonly used for CORS preflight requests.
+  - **`TRACE`** — Performs a diagnostic loopback test; the server echoes the received request back to the client. Can potentially expose sensitive information in request headers and may contribute to Cross-Site Tracing (XST) risks.
+  - **`CONNECT`** — Establishes a tunnel between the client and server, commonly used by HTTP proxies to create HTTPS connections. Misconfigured proxies may allow unauthorized tunneling to internal services.
+  - **`QUERY`** — Allows clients to send a query to a resource using a request body. Defined in RFC 9660; useful when a query is too complex or large to fit conveniently in a `GET` URL. Not widely supported by traditional web servers.
 
 - [ ] **HTTP Status Codes:** Learn the security-relevant status codes:
   - `200 OK`, `201 Created`, `204 No Content` — success states
@@ -3613,6 +3840,49 @@ _Understand the web from the ground up — how browsers communicate with servers
 | 3 | Set up OWASP Juice Shop (Docker); use browser DevTools to inspect session cookies; identify HttpOnly/Secure/SameSite flags on each cookie; document what each flag's absence allows | Cookie security analysis report |
 | 4 | Write a Python script using the `requests` library that: logs into Juice Shop, captures the session cookie, and makes an authenticated API call to retrieve a resource | Working Python script committed to Git |
 | 5 | Using Burp, capture a JWT from Juice Shop; decode the payload (base64); document what claims it contains; attempt the `alg: none` bypass and document whether it succeeds | JWT analysis notes with decoded payload and bypass attempt |
+
+### Web Security Lab Practice Guidance
+
+> [!NOTE]
+> All labs below are **free** unless noted otherwise. TryHackMe rotates which rooms are premium, so check the lock icon before starting.
+
+#### Hosted Labs *(No Setup)*
+
+| Topic | Where to practice |
+| --- | --- |
+| SQLi, auth, access control/IDOR, XSS, CSRF, path traversal, file upload, SSRF | **PortSwigger Web Security Academy**: every topic has its own labs, so start with **Apprentice** labs. This is your main lab site. |
+| All of the above, as a game | **Hacker101 CTF** (`hacker101.com/ctf`): free, beginner-friendly, and gives hints when you're stuck. |
+| Web basics, *"type and get points"* | **OverTheWire Natas**: 34 levels, like Bandit but for web. |
+| Mixed web challenges | **picoCTF** (Web Exploitation category) and **Root-Me** (Web Client and Web Server categories). |
+| Guided rooms | **TryHackMe**: *OWASP Top 10*, *Burp Suite: The Basics*, *SQL Injection Lab*, *Upload Vulnerabilities*, *Authentication Bypass* *(skip any that are locked)*. |
+| Deeper theory plus labs | **HTB Academy** (*SQL Injection Fundamentals*, *XSS*, *File Upload Attacks*; some sections are free) and **PentesterLab** (free tier). |
+
+#### Local Labs on Your Linux Machine
+
+These are the best ones for watching traffic directly in Burp Suite and Wireshark:
+
+```bash
+# OWASP Juice Shop: modern app, built-in scoreboard (http://localhost:3000)
+podman run -d --name juice -p 3000:3000 docker.io/bkimminich/juice-shop
+
+# WebGoat: guided lessons (http://localhost:8080/WebGoat)
+podman run -d --name webgoat -p 8080:8080 docker.io/webgoat/webgoat
+```
+
+- **DVWA:** The official repo has a compose setup. It has difficulty levels (`low`, `medium`, `high`), so you can practice the same bug against stronger filters.
+- **bWAPP** and **Mutillidae II:** Older, but cover many bug types in one app.
+- Put these in a **KVM VM** on your lab network, so you attack them from another VM and capture the traffic — tying directly back to **Module 04**.
+
+#### Suggested Order
+
+1. **PortSwigger SQLi and Auth Apprentice labs**, then **Natas levels 0–10** on the side.
+2. **Juice Shop:** start with the 1-star and 2-star challenges.
+3. **DVWA** at `low` difficulty for each bug type, then move up a level.
+4. **Hacker101 CTF** once you can solve PortSwigger Apprentice labs without hints.
+
+> [!WARNING]
+> - **Per lab:** Keep your write-up (vulnerability, payload, fix) and commit it to your repo, since those count toward your **Proof Gate**.
+> - **Scope rule:** Only attack these labs and your own local apps — **never** real sites.
 
 > [!IMPORTANT]
 > **Move-On Gate (Module 07):** I can explain the full HTTP request-response cycle, decode and analyze a session cookie, identify its security attributes, decode a JWT payload, and intercept/modify requests in Burp Suite. Only proceed to Stage 2 when I can explain WHY session hijacking works at the protocol level.
