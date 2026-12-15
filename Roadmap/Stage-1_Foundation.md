@@ -1535,17 +1535,17 @@ _Stage 1 — Foundation | Prerequisite: OS Internals | This module teaches the L
 > [!NOTE]
 > ⏱️ **Time Bracket: 2 days** — Day 1: Users/groups (useradd, usermod, /etc/passwd, /etc/shadow), password policy (chage, PAM). Day 2: File permissions (chmod octal + symbolic, SUID/SGID/sticky), sudo rules (visudo), ACLs (setfacl/getfacl). Deliverable: create 5 users with different permission profiles and verify access works as expected.
 
-- [ ] **User Accounts:** Create, modify, and delete users with **useradd/usermod/userdel**. Understand **/etc/passwd**, **/etc/shadow**, and **/etc/group** file structures.
+- [x] **User Accounts:** Create, modify, and delete users with **useradd/usermod/userdel**. Understand **/etc/passwd**, **/etc/shadow**, and **/etc/group** file structures.
 
-- [ ] **Group Management:** Create groups, assign users to primary and supplementary groups, understand **newgrp** and group-based access control.
+- [x] **Group Management:** Create groups, assign users to primary and supplementary groups, understand **newgrp** and group-based access control.
 
-- [ ] **Password Policy:** Configure password aging with **chage**, set complexity requirements via **PAM (pam_pwquality)**, and understand **/etc/login.defs**.
+- [x] **Password Policy:** Configure password aging with **chage**, set complexity requirements via **PAM (pam_pwquality)**, and understand **/etc/login.defs**.
 
-- [ ] **Sudo Configuration:** Understand **/etc/sudoers** syntax, use **visudo**, configure per-user and per-group sudo rules, and understand **NOPASSWD** risks.
+- [x] **Sudo Configuration:** Understand **/etc/sudoers** syntax, use **visudo**, configure per-user and per-group sudo rules, and understand **NOPASSWD** risks.
 
-- [ ] **File Permissions:** Master **rwx**, **chmod** (symbolic and octal), **chown**, **chgrp**. Understand **SUID, SGID, sticky bit** and their security implications.
+- [x] **File Permissions:** Master **rwx**, **chmod** (symbolic and octal), **chown**, **chgrp**. Understand **SUID, SGID, sticky bit** and their security implications.
 
-- [ ] **ACLs:** Configure **POSIX ACLs** with **getfacl/setfacl** for fine-grained access control beyond standard permissions.
+- [x] **ACLs:** Configure **POSIX ACLs** with **getfacl/setfacl** for fine-grained access control beyond standard permissions.
 
 ### Topic 2: Service & Process Management (Linux) — 🔬 Practical
 [[Module-02_Linux-Administration|📁]]
@@ -3629,7 +3629,7 @@ Using my virtualization platform, build a lab environment containing:
 _Understand the web from the ground up — how browsers communicate with servers, how state is maintained, how identity is established, and where attackers look for weaknesses. This is the “what is being attacked” context that makes Stage 2 make sense._
 
 > [!IMPORTANT]
-> **⚡ Pre-Flight Checklist — Complete BEFORE Stage 1:**
+> **⚡ Pre-Flight Checklist — Complete BEFORE Topic 1:**
 > - [ ] Install **[Burp Suite Community Edition](https://portswigger.net/burp/communitydownload)** and configure my browser to proxy through `127.0.0.1:8080`. Intercept one HTTP request before reading any further.
 > - [ ] Install **Docker** (`sudo apt install docker.io`) and run OWASP Juice Shop: `docker run -d -p 3000:3000 bkimminich/juice-shop`. Verify I can access `http://localhost:3000`.
 > - [ ] Install the **Wappalyzer** browser extension (Firefox/Chrome) to fingerprint technology stacks on any site.

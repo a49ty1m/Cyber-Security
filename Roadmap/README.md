@@ -20,7 +20,7 @@
 > [!IMPORTANT]
 > This is the **only** section that drives day-to-day work. Everything below it is reference. The roadmap is frozen for the window: no new modules, no new scope. New ideas go in the [[#🅿️ Parking Lot|Parking Lot]] and get looked at on review day, not mid-month.
 
-- **Window start:** `2026-12-07` · **Window end:** start + 26 weeks
+- **Window start:** `2026-12-15` · **Window end:** start + 26 weeks
 - **Goal (must):** pass the **🏁 Foundation Proof Gate** with evidence committed to this repo.
 - **Stretch:** Footprinting (08) and Scanning (09) on real targets with writeups.
 - **Not in this window:** everything from Module 10 onward. That is not failure, it is the plan.
