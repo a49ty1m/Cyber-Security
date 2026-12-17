@@ -217,9 +217,9 @@
 > [!NOTE]
 > ⏱️ **Time Bracket: 3–4 days** — Read all items, then draw a diagram mapping Ring 0 vs Ring 3, annotate each item with its offensive/defensive implication. Write notes on Windows PEB and Linux namespace/cgroup structure. You cannot skip this — privilege escalation techniques in Stage 2 depend directly on this content.
 
-- [ ] **Privilege Levels:** Master the **"Ring" architecture**; specifically the separation between **Ring 0** (Kernel) and **Ring 3** (User).
+- [x] **Privilege Levels:** Master the **"Ring" architecture**; specifically the separation between **Ring 0** (Kernel) and **Ring 3** (User).
 
-- [ ] **System Calls:** Trace syscall execution (e.g., **NtCreateFile** or **execve**) from user-space API calls through the Interrupt to the kernel handler.
+- [x] **System Calls:** Trace syscall execution (e.g., **NtCreateFile** or **execve**) from user-space API calls through the Interrupt to the kernel handler.
 
 - [ ] **Process & Thread Mechanics:** Understand the lifecycle of processes and threads, including scheduling and context switching.
 
@@ -1553,11 +1553,11 @@ _Stage 1 — Foundation | Prerequisite: OS Internals | This module teaches the L
 > [!NOTE]
 > ⏱️ **Time Bracket: 2 days** — Day 1: systemd (systemctl start/stop/enable/mask, unit files, targets). Day 2: Process management (ps, top, kill, nice, zombie processes), cron/systemd timers, and package management (apt/dnf). Boot sequence drill: trace GRUB2 → systemd → target from cold boot in your VM.
 
-- [ ] **systemd:** Manage services with **systemctl** (start, stop, enable, disable, status, mask). Understand **unit files**, **targets**, and **dependencies**.
+- [x] **systemd:** Manage services with **systemctl** (start, stop, enable, disable, status, mask). Understand **unit files**, **targets**, and **dependencies**.
 
-- [ ] **Process Management:** Use **ps, top, htop, kill, killall, nice, renice**. Understand **PID, PPID, process states, zombie processes**, and **signal handling**.
+- [x] **Process Management:** Use **ps, top, htop, kill, killall, nice, renice**. Understand **PID, PPID, process states, zombie processes**, and **signal handling**.
 
-- [ ] **Cron & Timers:** Schedule tasks with **crontab** and **systemd timers**. Understand cron syntax, **/etc/cron.d/**, and security implications of cron jobs.
+- [x] **Cron & Timers:** Schedule tasks with **crontab** and **systemd timers**. Understand cron syntax, **/etc/cron.d/**, and security implications of cron jobs.
 
 - [ ] **Package Management:** Install, update, and remove software with **apt (Debian/Ubuntu)** and **dnf/yum (RHEL/Fedora)**. Understand **repositories, GPG signing, and dependency resolution**.
 
