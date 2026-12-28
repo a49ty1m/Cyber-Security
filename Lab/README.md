@@ -10,7 +10,9 @@
 | ----- | --------------- | ------------------- | ------- |
 | 🐧 [Metasploitable 2](Metasploitable_2/TASK_LIST.md) | Network exploitation, service attacks, post-exploitation | Stage 2: Offense I — Modules 08–13 | [Task List](Metasploitable_2/TASK_LIST.md) |
 | 🌐 [OWASP Broken WebApps](OWASP_Broken_WebApps/TASK_LIST.md) | OWASP Top 10, web app security, Burp Suite methodology | Stage 3: Web & App Sec — Modules 14–18 | [Task List](OWASP_Broken_WebApps/TASK_LIST.md) |
-| 🏰 [OverTheWire Bandit](OverTheWire/Bandit/README.md) | Linux CLI, SSH, file permissions, scripting | Stage 1: Foundation — Module 02 (Linux Admin) | [Levels 0–33](OverTheWire/Bandit/README.md) |
+| 🏰 [OverTheWire Bandit](OverTheWire/Bandit/README.md) | Linux CLI, SSH, file permissions, scripting | Stage 1: Foundation — Module 02 (Linux Admin) | [Levels 0–34](OverTheWire/Bandit/README.md) |
+| 🕸️ [OverTheWire Natas](OverTheWire/Natas/README.md) | Web security, HTTP, PHP source review, cookies, injection | Stage 1: M07 (`0–10`) → Stage 3: M14–16 (`11–34`) | [Levels 0–34](OverTheWire/Natas/README.md) · [Passwords](OverTheWire/Natas/Natas_Pass_Table.md) |
+| 🧠 [Lab Methodology Guide](LAB_GUIDE.md) | Universal mental-model & note-taking workflow | All Stages | [LAB_GUIDE.md](LAB_GUIDE.md) |
 
 ---
 
@@ -18,19 +20,26 @@
 
 ```
 Lab/
-├── INFO.md                          # Lab environment setup notes
-├── LAB_GUIDE.md                     # Lab methodology guide
+├── README.md                        # Lab hub (you are here)
+├── LAB_GUIDE.md                     # Universal lab learning methodology
 ├── Metasploitable_2/
 │   └── TASK_LIST.md                 # 53 structured tasks + 3 bonus
 ├── OWASP_Broken_WebApps/
 │   └── TASK_LIST.md                 # Web security curriculum
 ├── OverTheWire/
-│   ├── README.md                    # OverTheWire index
-│   └── Bandit/
+│   ├── README.md                    # OverTheWire wargames index
+│   ├── Bandit/
+│   │   ├── README.md                # Level index + progress tracker
+│   │   ├── Bandit_Pass_Table.md     # Solved Bandit passwords
+│   │   └── bandit_level-*.md        # Individual level writeups (0–34)
+│   └── Natas/
 │       ├── README.md                # Level index + progress tracker
-│       └── bandit-level-00.md ...   # Individual level writeups (0–33)
+│       ├── Natas_Pass_Table.md      # Solved Natas passwords
+│       └── natas_level-*.md         # Individual level writeups (0–34)
 └── THM/
-    └── WINDOWS.md                   # TryHackMe Windows notes
+    ├── THE_GAME.md                  # TryHackMe notes
+    ├── HACKER HOLIDAY/              # Advent / seasonal room writeups
+    └── WINDOWS_INCIDENT_SURFACE/    # Windows incident surface tasks (2–8)
 ```
 
 ---

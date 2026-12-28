@@ -46,11 +46,29 @@
 
 ---
 
-## 🚀 How To Use This Roadmap
+## 🚀 Start Here & How To Use This Roadmap
 
-1. **Follow Current Focus.** Don't pick modules by mood.
-2. **Reference:** the Execution Order, Learning Matrix and Stage files are a knowledge base. Look things up, don't try to finish them all.
-3. **Targeted jumps** (e.g. Web Security first for a specific goal) are allowed only at a review day, never mid-month.
+1. **Orient:** Start at [[#📍 Current Focus — 6-Month Window|Current Focus]] above, verify [[#🛠️ Lab Setup|Lab Setup]], then open your active Stage file and follow the [[#⏱️ Daily Protocol|Daily Protocol]].
+2. **One module at a time:** Follow Current Focus. Don't pick modules by mood or try to add everything at once.
+3. **Quality over speed:** Hands-on labs and proof artifacts are mandatory; reading is the fallback, not the plan. Don't skip Stage 1 foundations (deferred Stage 1 topics like PQC and Zero Trust return after the 6-month window).
+4. **Reference, not a checklist to cram:** The Execution Order, Learning Matrix, and Stage files are a knowledge base — look things up as needed, and track progress via Monthly Reviews and repo commits.
+5. **Targeted jumps** (e.g., Web Security first for a specific goal) are allowed only on a review day, never mid-month.
+
+> [!info]- 📦 2025–2026 Expansion Additions & Target Outcomes *(merged from legacy `START_HERE`)*
+> **7 Additions Integrated (55–60% → 85%+ modern threat coverage):**
+> - **Post-Quantum Cryptography (PQC)** → Stage 1, Module `05` (Topic 6) *(after 6-month window)*
+> - **Zero Trust Architecture (ZTA)** → Stage 1, Module `06` (Topic 7) *(after 6-month window)*
+> - **Advanced OSINT** → Stage 2, Module `08`
+> - **Mobile Application Security** → Stage 3, Module `17B` *(high-demand specialty)*
+> - **Supply Chain Security** → Stage 4, Module `21` *(SBOM, Cosign, SLSA)*
+> - **SOC & SIEM Engineering** → Stage 4, Module `19A` *(purple-team / IR versatility)*
+> - **Hands-On Malware Analysis** → Stage 5, Module `27B` *(practical RE & memory forensics)*
+>
+> **What You'll Achieve:**
+> - **Mobile & AppSec:** Analyze Android APKs with MobSF + Frida and bypass iOS SSL pinning (`17B`), alongside core web/API/network pentesting.
+> - **Purple Team & Detection:** Write Sigma and KQL detection rules across Splunk, Elastic, and Sentinel (`19A`, `22`).
+> - **Malware & Supply Chain:** Perform static/dynamic malware analysis and memory forensics with FLARE VM, REMnux, Ghidra, and Volatility 3 (`25`, `27B`), and assess CI/CD and container supply chain risks (`21`).
+> - **Modern Architecture:** Understand quantum-resistant cryptography (`05`) and Zero Trust identity-centric controls (`06`).
 
 ---
 
@@ -70,12 +88,12 @@
 
 | # | Module | Depth | Roadmap est. | Window |
 | :---: | --- | :---: | :---: | :---: |
-| 01 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 01: Fundamentals\|Fundamentals]], hardware, OS, memory, data representation, programming, PQC, Zero Trust 🆕 | 🔴 | 5–8 wks | 🔬 essentials only |
+| 01 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 01: Fundamentals\|Fundamentals]], hardware, OS, memory, data representation, programming | 🔴 | 5–8 wks | 🔬 essentials only |
 | 02 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 02: Linux Administration\|Linux Administration]] | 🔴 | 1.5–2 wks | 🎯 |
 | 04 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 04: Networking Fundamentals\|Networking Fundamentals]] | 🔴 | 2.5–4 wks | 🎯 |
 | 07 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 07: Web Technology Fundamentals\|Web Technology Fundamentals]], HTTP, cookies, CORS, REST | 🔴 | 1–1.5 wks | 🎯 |
-| 05 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 05: Cryptography\|Cryptography]], core concepts and attacks | 🔴 | 1.5–2 wks | 🎯 |
-| 06 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 06: Authentication Standards\|Authentication Standards]], sessions, JWT, OAuth, MFA | 🔴 | 1.5–2 wks | 🎯 |
+| 05 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 05: Cryptography\|Cryptography]], core concepts, attacks + PQC 🆕 | 🔴 | 1.5–2 wks | 🎯 *(PQC after window)* |
+| 06 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 06: Authentication Standards\|Authentication Standards]], sessions, JWT, OAuth, MFA + Zero Trust 🆕 | 🔴 | 1.5–2 wks | 🎯 *(ZTA after window)* |
 | 03 | [[Cyber-Security/Roadmap/Stage-1_Foundation#Module 03: Windows Administration\|Windows Administration]] | 🟡 | 2–2.5 wks | 🎯 |
 | 🏁 | [[Cyber-Security/Roadmap/Stage-1_Foundation#🏁 Foundation Proof Gate\|Foundation Proof Gate]]: 10 PCAPs, admin baselines, 3 scripts, lab report | — | — | 🎯 |
 | 08 | [[Cyber-Security/Roadmap/Stage-2_Offense-I#Module 08: Footprinting & Reconnaissance\|Footprinting & Reconnaissance]] + Advanced OSINT 🆕 | 🔴 | 1.5–2 wks | 🟡 |
@@ -103,7 +121,7 @@
 | 19A | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 19A: SOC & Security Operations\|SOC & Security Operations]] 🆕 (moved back: needed before purple teaming, not before offense) | 🟡 | 2–3 wks | ⏭️ |
 | 22 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 22: Adversary Emulation & Purple Teaming\|Adversary Emulation & Purple Teaming]] | 🔴 | 1 wk | ⏭️ |
 | 25 | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 25: Malware & Weaponization (Conceptual)\|Malware & Weaponization]] (conceptual) | 🔵 | 1 wk | ⏭️ |
-| 27B | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27B: Malware Analysis\|Malware Analysis]] 🆕 (before 27: understand malware before building evasion) | 🔴 | 3–4 wks | ⏭️ |
+| 27B | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27B: Hands-On Malware Analysis & Reverse Engineering\|Malware Analysis]] 🆕 (before 27: understand malware before building evasion) | 🔴 | 3–4 wks | ⏭️ |
 | 27 | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27: Offensive Development & Tooling\|Offensive Development & Tooling]] | 🔴 | 4–6 wks | ⏭️ |
 | 29 | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 29: Red Team Operations & Tradecraft\|Red Team Operations & Tradecraft]] | 🔴 | 2–3 wks | ⏭️ |
 | 27C | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27C: Vulnerability Research & Fuzzing\|Vulnerability Research & Fuzzing]] 🆕 | 🔴 | 2–3 wks | ⏭️ |
@@ -191,6 +209,12 @@ A Floor day still counts. A zero day doesn't. When focus dies halfway through a 
 
 **Rules:** snapshot before every lab, isolated virtual network for anything offensive, only attack what you own or are explicitly authorised to test.
 
+> [!note]- 📦 Specialized Lab VMs & Free Tools *(Stages 3–5 — defer until needed)*
+> All specialized stacks below are free or offer free/dev tiers:
+> - **Mobile Security (`17B`):** Frida + Objection, MobSF, Drozer, Android Studio, Genymotion (free tier)
+> - **SOC / SIEM (`19A`):** Splunk (free dev license), Elastic Stack, Microsoft Sentinel (Azure free trial)
+> - **Malware Analysis (`25` / `27B`):** FLARE VM (Windows VM), REMnux (Linux VM), Ghidra, Volatility 3, x64dbg
+
 ---
 
 ## 📚 Module Learning Matrix
@@ -225,14 +249,14 @@ Tools, reading and checkpoints per module. Open the stage you're in.
 > | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 15: Session Hijacking & Token Attacks\|15 Session & Tokens]] | Burp (Sequencer/Repeater), `jwt_tool`, Cookie Editor, DevTools | WAHH Ch.7; PortSwigger JWT guide | [PortSwigger: JWT](https://portswigger.net/web-security/jwt); [THM: Post Request Box](https://tryhackme.com/room/postrequestbox); [HTB: Pikaboo](https://app.hackthebox.com/machines/Pikaboo) |
 > | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 16: Web Server Hacking\|16 Web Server Hacking]] | `nikto`, `whatweb`, `ffuf`, `git-dumper`, `davtest` | *The Hacker Playbook 3* Ch.6; RTFM §Web Servers | [HTB](https://app.hackthebox.com/machines) (Mirai, Shocker); [PortSwigger: Directory Traversal](https://portswigger.net/web-security/file-path-traversal) |
 > | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 17: API Security\|17 API Security]] | Postman, `kiterunner`, `arjun`, `ffuf`, Altair, `grpc_cli` | *Hacking APIs* (Corey Ball); OWASP API Top 10; PortSwigger API guide | [PortSwigger: API Testing](https://portswigger.net/web-security/api-testing); [HTB](https://app.hackthebox.com/machines) (JSON, DevOops); [THM: API Hacking](https://tryhackme.com/room/apihacking) |
-> | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 17B: Mobile Application Security\|17B Mobile]] 🆕 | Android Studio, ADB, Frida, Objection, MobSF, JADX, APKTool, drozer | *Mobile Application Hacker's Handbook*; OWASP MSTG; *Android Hacker's Handbook* | [OWASP UnCrackable Apps](https://github.com/OWASP/owasp-mstg); [InsecureBankv2](https://github.com/dineshshetty/Android-InsecureBankv2); [DVIA-v2](https://github.com/prateek147/DVIA-v2) |
+> | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 17B: Mobile Application Security\|17B Mobile]] 🆕 | Android Studio, ADB, Frida, Objection, MobSF, JADX, APKTool, drozer, Genymotion | *Mobile Application Hacker's Handbook*; OWASP MSTG; *Android Hacker's Handbook*; *iOS Application Security* | [OWASP UnCrackable Apps](https://github.com/OWASP/owasp-mstg); [InsecureBankv2](https://github.com/dineshshetty/Android-InsecureBankv2); [DVIA-v2](https://github.com/prateek147/DVIA-v2) |
 > | [[Cyber-Security/Roadmap/Stage-3_Web-and-App-Sec#Module 18: Bug Bounty Methodology\|18 Bug Bounty]] | `subfinder`, `nuclei`, `subjack`, `trufflehog`, GitHub dorking | *Real-World Bug Hunting*; *Bug Bounty Bootcamp* (Vickie Li) Ch.1-15 | 3+ public report writeups; [HTB Academy: Bug Bounty Hunter](https://academy.hackthebox.com/path/preview/bug-bounty-hunter); [HackerOne Hacktivity](https://hackerone.com/hacktivity) |
 
 > [!example]- 🏢 Stage 4: Enterprise (19–26)
 > | Module | Core Tools | Required Reading | CTF / Lab Checkpoints |
 > | :---: | --- | --- | --- |
 > | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 19: Active Directory & Entra ID\|19 Active Directory]] | BloodHound/SharpHound, Rubeus, Mimikatz, Impacket, PowerView, Certify | *Active Directory Security* (Schroeder); *Attacking Active Directory* (Mayfly); RTFM §AD | [HTB](https://app.hackthebox.com/machines) (Forest, Sauna, Cascade, Resolute, Blackfield); [THM: Attacking Kerberos](https://tryhackme.com/room/attackingkerberos); [THM: Breaching AD](https://tryhackme.com/room/breachingad); [THM: Attacktive Directory](https://tryhackme.com/room/attacktivedirectory) |
-> | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 19A: SOC & Security Operations\|19A SOC Ops]] 🆕 | Splunk, Elastic, Sentinel, Sysmon, Sigma, YARA, Velociraptor | *Applied Incident Response* (Anson); *Blue Team Handbook*; vendor docs | [Boss of the SOC](https://cyberdefenders.org/blueteam-ctf-challenges/); [Splunk Attack Range](https://github.com/splunk/attack_range); build a Sysmon + SIEM detection lab |
+> | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 19A: SOC & Security Operations\|19A SOC Ops]] 🆕 | Splunk (free dev), Elastic Stack, Sentinel (free trial), Sysmon, Sigma (KQL/SPL), YARA, Velociraptor | *Applied Incident Response* (Anson); *Blue Team Handbook*; vendor docs | [Boss of the SOC](https://cyberdefenders.org/blueteam-ctf-challenges/); [Splunk Attack Range](https://github.com/splunk/attack_range); build a Sysmon + SIEM detection lab |
 > | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 20: Cloud Computing\|20 Cloud Security]] | AWS CLI, Azure CLI, `gcloud`, Pacu, ScoutSuite, Prowler, `s3scanner` | *Hands-On AWS Penetration Testing* (Gilbert); *Cloud Security Handbook* Ch.1-8 | [THM: Cloud Security](https://tryhackme.com/module/cloud-security); [HTB Cloud Labs](https://app.hackthebox.com/machines); [flAWS.cloud](http://flaws.cloud/) |
 > | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 21: Container & Orchestration Security\|21 Containers & K8s]] | Docker, `kubectl`, `kube-hunter`, `kube-bench`, `deepce`, `cdk-go` | *Container Security* (Liz Rice); *Kubernetes Security* Ch.1-6; RTFM §Containers | [THM: Intro to Docker](https://tryhackme.com/room/introtodocker); [HTB](https://app.hackthebox.com/machines) (Pit, Epsilon); [Kubernetes Goat](https://madhuakula.com/kubernetes-goat/) |
 > | [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 22: Adversary Emulation & Purple Teaming\|22 Adversary Emulation]] | ATT&CK Navigator, Atomic Red Team, Caldera, Sigma | *Adversarial Tradecraft in Cybersecurity* (Borges); MITRE ATT&CK docs | [MITRE ATT&CK](https://attack.mitre.org/) run 10+ techniques; [Atomic Red Team](https://atomicredteam.io/); build detections in the lab SIEM |
@@ -245,7 +269,7 @@ Tools, reading and checkpoints per module. Open the stage you're in.
 > | Module | Core Tools | Required Reading | CTF / Lab Checkpoints |
 > | :---: | --- | --- | --- |
 > | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27: Offensive Development & Tooling\|27 Offensive Dev]] | Visual Studio, C/C++, Go, Rust, `x64dbg`, `msfvenom`, BOF compilers | *Red Team Development and Operations* Ch.1-12; *Black Hat Go* Ch.1-9; *Offensive Rust* | Custom shellcode loader; AMSI/ETW bypass PoC; [HTB Offensive Development](https://app.hackthebox.com/challenges) |
-> | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27B: Malware Analysis\|27B Malware Analysis]] 🆕 | Ghidra, IDA Pro, `x64dbg`, Volatility 3, Cuckoo, YARA, ProcMon | *Practical Malware Analysis*; *Malware Analyst's Cookbook*; *The Art of Memory Forensics* | 10+ samples in [FLARE VM](https://github.com/mandiant/flare-vm); [Malware Traffic Analysis](https://www.malware-traffic-analysis.net/); write YARA rules |
+> | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27B: Hands-On Malware Analysis & Reverse Engineering\|27B Malware Analysis]] 🆕 | Ghidra, IDA Pro, `x64dbg`, Volatility 3, Cuckoo, YARA, ProcMon | *Practical Malware Analysis*; *Malware Analyst's Cookbook*; *The Art of Memory Forensics* | 10+ samples in [FLARE VM](https://github.com/mandiant/flare-vm) / [REMnux](https://remnux.org/); [Malware Traffic Analysis](https://www.malware-traffic-analysis.net/); write YARA rules |
 > | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27C: Vulnerability Research & Fuzzing\|27C Vuln Research]] 🆕 | AFL++, LibFuzzer, honggfuzz, Ghidra, BinDiff, `pwntools`, CodeQL | *The Fuzzing Book*; *A Bug Hunter's Diary*; *The Art of Software Security Assessment* | Fuzz 5+ targets; find 1+ CVE-worthy bug; exploit PoC; [Fuzzing101](https://github.com/antonio-morales/Fuzzing101) |
 > | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 28: AI & LLM Red Teaming\|28 AI Red Teaming]] | Python, OpenAI/Anthropic APIs, LangChain, HuggingFace, prompt-injection frameworks | *AI Security* (Emily Fox); arXiv LLM security papers; OWASP LLM Top 10 | [Gandalf](https://gandalf.lakera.ai/) all levels; prompt-injection CTF; RAG poisoning PoC; document 3 novel attacks |
 > | [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 29: Red Team Operations & Tradecraft\|29 Red Team Ops]] | Sliver/Mythic C2, Cobalt Strike (conceptual), OPSEC tooling | *Red Team Development and Operations* Ch.13-20; *Operator Handbook*; MITRE ATT&CK | Design a campaign plan; multi-stage lab attack with [Sliver](https://github.com/BishopFox/sliver); document OPSEC |
