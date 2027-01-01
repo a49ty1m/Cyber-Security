@@ -1264,7 +1264,7 @@
 
 - [ ] **Mentalist / PACK:** Use **Mentalist (GUI) or PACK (Policy Analysis)** to analyze cracked passwords and generate statistically optimized masks and rules.
 
-> 📌 **Cross-Reference:** Password cracking skills are directly applied in **[[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 19: Active Directory & Entra ID|Stage 4: Module 19 (Active Directory & Entra ID)]]** (Kerberoasting, AS-REP Roasting), **[[Cyber-Security/Roadmap/Shelf_Post-Hire#Shelf 01: Wireless Network Security|Shelf 01: Wireless Network Security]]** (WPA handshake cracking), and **Module 13: System Hacking** (credential-based lateral movement). Complete this module before Stage 4.
+> 📌 **Cross-Reference:** Password cracking skills are directly applied in **[[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 19: Active Directory & Entra ID|Stage 4: Module 19 (Active Directory & Entra ID)]]** (Kerberoasting, AS-REP Roasting), **[[Cyber-Security/Roadmap/Stage-Last_Shelf_Post-Hire#Shelf 01: Wireless Network Security|Shelf 01: Wireless Network Security]]** (WPA handshake cracking), and **Module 13: System Hacking** (credential-based lateral movement). Complete this module before Stage 4.
 
 ---
 
@@ -1939,7 +1939,7 @@
 > - **Sniffing & Spoofing (ARP/DNS/MITM):** [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 23: Sniffing & Spoofing|Stage 4: Module 23]]
 > - **Social Engineering (Phishing/Pretexting):** [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 24: Social Engineering|Stage 4: Module 24]]
 > - **Malware & Weaponization (Payload Generation):** [[Cyber-Security/Roadmap/Stage-4_Enterprise#Module 25: Malware & Weaponization (Conceptual)|Stage 4: Module 25]] & [[Cyber-Security/Roadmap/Stage-5_Specialized#Module 27: Offensive Development & Tooling|Stage 5: Module 27]]
-> - **Denial of Service & Resilience:** [[Cyber-Security/Roadmap/Shelf_Post-Hire#Shelf 17: Denial of Service & Availability Resilience|Shelf 17]]
+> - **Denial of Service & Resilience:** [[Cyber-Security/Roadmap/Stage-Last_Shelf_Post-Hire#Shelf 17: Denial of Service & Availability Resilience|Shelf 17]]
 
 ------
 

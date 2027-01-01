@@ -328,7 +328,7 @@
 - [ ] **Mobile Security Concepts:** Know that **rooting/jailbreaking**, **certificate pinning**, **biometric authentication**, and **hardware-backed keystores** are key security mechanisms on mobile platforms.
 
 > [!NOTE]
-> **Cross-Reference:** Full mobile architecture details (APK/IPA structure, SELinux sandboxing, app permissions, Keychain/Keystore internals) and all exploitation techniques (Frida, SSL pinning bypass, runtime manipulation) are covered in **[[Cyber-Security/Roadmap/Shelf_Post-Hire#Shelf 02: Mobile Platform Pentesting|Shelf 02: Mobile Platform Pentesting]]** (Shelf 02). Do not attempt until completing Stages 2–4.
+> **Cross-Reference:** Full mobile architecture details (APK/IPA structure, SELinux sandboxing, app permissions, Keychain/Keystore internals) and all exploitation techniques (Frida, SSL pinning bypass, runtime manipulation) are covered in **[[Cyber-Security/Roadmap/Stage-Last_Shelf_Post-Hire#Shelf 02: Mobile Platform Pentesting|Shelf 02: Mobile Platform Pentesting]]** (Shelf 02). Do not attempt until completing Stages 2–4.
 
 ---
 
@@ -1960,6 +1960,7 @@ sudo dnf install @virtualization virt-manager
 > ⚠️ **Floor warning:** The 2.5-week floor assumes prior networking exposure. If starting from scratch (no subnetting, no TCP/IP, no Wireshark), plan for 3.5–4 weeks. The PCAP lab estimate (3–5 days) is accurate only if Wireshark has been run in parallel with each layer — if saved for the end, add 1 extra week.
 
 ### Layer 1: Physical (The Hardware Surface) — 🧠 Conceptual
+[[Topic-1_Layer-1-Physical|📁]]
 
 > [!NOTE]
 > ⏱️ **Time Bracket: 3–4 days** — Transmission media (UTP/STP/fiber, attenuation, crosstalk), wireless standards (NFC/Bluetooth/WiFi/cellular), hardware components (NICs, MAC addresses, promiscuous mode, transceivers), network topologies (star/ring/mesh), and architecture designs (2-tier, 3-tier, spine-leaf). Physical layer attacks (cable tapping, signal jamming, rogue APs). Deliverable: draw a 3-tier network topology diagram with labeled L1 components.
@@ -2037,6 +2038,7 @@ sudo dnf install @virtualization virt-manager
 ---
 
 ### Layer 2: Data Link (The Local Target) — 🧠 Conceptual
+[[Topic-2_Layer-2-Data-Link|📁]]
 
 > [!NOTE]
 > ⏱️ **Time Bracket: 4–5 days** — MAC addressing (unicast/multicast/broadcast, frame structure, MTU), ARP (cache mechanics, DAI defense), VLAN tagging (802.1Q, VLAN hopping, double-tagging), switch architecture (CAM tables, MAC flooding, STP/BPDU), L2 security features (port security, DHCP snooping, DAI, IP Source Guard), and Rapid PVST+ (port states, PortFast, BPDU Guard). Deliverable: configure VLANs with inter-VLAN routing in your lab and capture an ARP exchange in Wireshark.
@@ -2172,6 +2174,7 @@ sudo dnf install @virtualization virt-manager
 ---
 
 ### Layer 3: Network (The Routing Logic) — 🧠 Conceptual
+[[Topic-3_Layer-3-Network|📁]]
 
 > [!NOTE]
 > ⏱️ **Time Bracket: 5–6 days** — This is the most important networking layer for security. Day 1–2: IPv4/IPv6 addressing, CIDR subnetting (calculate host ranges mentally for /24, /25, /26, /30), private/public space. Day 3: Routing (static, default route, longest-prefix match, OSPF basics). Day 4: BGP awareness (hijacking, RPKI), NAT/PAT mechanics. Day 5: ICMP (ping, traceroute, redirect, tunneling). Day 6: Gateway security (ICMP redirects, gateway impersonation, firewall positioning). Deliverable: subnet a /20 into 4 usable /22 subnets without a calculator and configure static routes between 3 subnets in your lab.
@@ -2283,6 +2286,7 @@ sudo dnf install @virtualization virt-manager
 ---
 
 ### Layer 4: Transport (The Reliability Layer) — 🧠 Conceptual
+[[Topic-4_Layer-4-Transport|📁]]
 
 > [!NOTE]
 > ⏱️ **Time Bracket: 3–4 days** — Day 1: TCP header structure (flags, sequence numbers, acknowledgments), 3-way handshake, TCP state machine (LISTEN → SYN_SENT → ESTABLISHED → CLOSE_WAIT). Day 2: UDP protocol, common port memorization (SSH 22, DNS 53, HTTP 80, HTTPS 443, RDP 3389, LDAP 389, Kerberos 88, SMB 445). Day 3: Nmap scan types (-sS, -sT, -sU, -sA, -sF) — run each against your lab. Day 4: TCP/UDP attacks (SYN flood, sequence prediction, RST injection) and transport layer filtering (stateless vs stateful firewalls, IDS evasion). Deliverable: capture a full TCP 3-way handshake in Wireshark and label every flag.
@@ -2362,6 +2366,7 @@ sudo dnf install @virtualization virt-manager
 ---
 
 ### Layers 5-7: Application & Session (The Payload) — 🧠 Conceptual
+[[Topic-5_Layers-5-to-7-Application|📁]]
 
 > [!NOTE]
 > ⏱️ **Time Bracket: 3–4 days** — Day 1: DNS (record types, query process, caching, poisoning, amplification, exfiltration, DNSSEC, tools: dig/nslookup/host) + DHCP (DORA sequence, starvation, rogue server). Day 2: NTP/SNMP/Syslog (architecture, vulnerabilities, community strings). Day 3: TLS/HTTPS (handshake, cipher suites, certificate validation, HSTS, SSL stripping, Heartbleed/POODLE awareness) + HTTP (methods, headers, status codes, REST). Day 4: VPN/tunneling protocols (IPsec, WireGuard, OpenVPN, GRE), authentication protocols (Kerberos, RADIUS, TACACS+, NTLM, OAuth). Deliverable: use `openssl s_client -connect example.com:443` and annotate the full TLS handshake output.
@@ -2906,6 +2911,7 @@ _Purpose: Develop a repeatable, professional workflow for capturing, filtering, 
 ---
 
 ## Module 05: Cryptography
+[[Module-05_Cryptography|📁]]
 
 > [!NOTE]
 > **📚 Recommended Books for This Module**
@@ -2918,6 +2924,7 @@ _Purpose: Develop a repeatable, professional workflow for capturing, filtering, 
 > Crypto is conceptual-heavy but lab-reinforced. Don’t skip the labs — seeing AES-ECB mode encrypt an image and watching the pattern remain visible is worth more than reading about it for an hour.
 
 ### Topic 1: Core Concepts & Algorithms — 🧠 Conceptual
+[[Topic-1_Core-Concepts-and-Algorithms|📁]]
 
 > [!TIP]
 > **Goal:** Build a working mental model of every cryptographic primitive used in security — symmetric ciphers, asymmetric key operations, hash functions, MACs, and key derivation. Stage 5 teaches how these break. You need this stage first or Stage 5 will be memorisation without understanding.
@@ -2980,6 +2987,7 @@ _Purpose: Develop a repeatable, professional workflow for capturing, filtering, 
 ---
 
 ### Topic 2: Secure Communication (Data in Transit) — 🧠 Conceptual
+[[Topic-2_Secure-Communication|📁]]
 
 > [!TIP]
 > **Goal:** Understand exactly how TLS secures a connection — every step of the handshake, every field in the cipher suite string, and why forward secrecy matters.
@@ -3044,6 +3052,7 @@ _Purpose: Develop a repeatable, professional workflow for capturing, filtering, 
 ---
 
 ### Topic 3: Identity & Trust (PKI) — 🧠 Conceptual
+[[Topic-3_Identity-and-Trust-PKI|📁]]
 
 > [!TIP]
 > **Goal:** Understand how the internet decides to trust a server’s public key — and how that trust infrastructure is attacked.
@@ -3107,6 +3116,7 @@ _Purpose: Develop a repeatable, professional workflow for capturing, filtering, 
 ---
 
 ### Topic 4: Data at Rest & Password Security — 🧠 Conceptual
+[[Topic-4_Data-at-Rest-and-Password-Security|📁]]
 
 > [!TIP]
 > **Goal:** Secure stored data.
@@ -3131,6 +3141,7 @@ _Purpose: Develop a repeatable, professional workflow for capturing, filtering, 
 ---
 
 ### Topic 5: Cryptographic Attacks & Weaknesses — 🧠 Conceptual
+[[Topic-5_Cryptographic-Attacks|📁]]
 
 > [!TIP]
 > **Goal:** Understand how crypto fails at the mechanism level — not just which algorithms are “weak”, but WHY they break.
@@ -3267,6 +3278,7 @@ sudo dnf install john hashcat
 ---
 
 ## Module 06: Authentication Standards
+[[Module-06_Authentication-Standards|📁]]
 
 > [!IMPORTANT]
 > **Why This Exists Here:** Modules 15, 17, 19, and 25 all reference OAuth, OIDC, JWT, and session tokens as attack surfaces. Students routinely hit JWT attacks and OAuth consent phishing without understanding how token issuance actually works. This primer fills that conceptual gap now — before I hit the attack techniques. Deep exploitation and protocol abuse are covered in Module 17 (API Security, Stage 3) and Module 19 (Entra ID, Stage 4). This module is concepts only.
@@ -3279,6 +3291,7 @@ sudo dnf install john hashcat
 _Purpose: Understand how modern applications establish and maintain identity. Understand what tokens ARE, how they are issued, and how they are validated — before I learn to forge or steal them._
 
 ### Topic 1: Session-Based Authentication — 🧠 Conceptual
+[[Topic-1_Session-Based-Authentication|📁]]
 
 > [!TIP]
 > **Goal:** Understand the original web identity model — the one most legacy applications still use.
@@ -3301,6 +3314,7 @@ _Purpose: Understand how modern applications establish and maintain identity. Un
 ---
 
 ### Topic 2: Token-Based Authentication & JWT — 🧠 Conceptual
+[[Topic-2_Token-Based-Authentication-and-JWT|📁]]
 
 > [!TIP]
 > **Goal:** Understand stateless authentication tokens — how they are structured, signed, validated, and abused.
@@ -3339,6 +3353,7 @@ _Purpose: Understand how modern applications establish and maintain identity. Un
 ---
 
 ### Topic 3: OAuth 2.0 — Delegated Authorization — 🧠 Conceptual
+[[Topic-3_OAuth2-Delegated-Authorization|📁]]
 
 > [!TIP]
 > **Goal:** Understand what OAuth is, what problem it solves, and how the authorization code flow works — before I attack it in Stage 3.
@@ -3376,6 +3391,7 @@ _Purpose: Understand how modern applications establish and maintain identity. Un
 ---
 
 ### Topic 4: OpenID Connect (OIDC) — Federated Identity — 🧠 Conceptual
+[[Topic-4_OpenID-Connect|📁]]
 
 > [!TIP]
 > **Goal:** Understand how OIDC extends OAuth 2.0 to provide authentication (identity), not just authorization.
@@ -3405,6 +3421,7 @@ _Purpose: Understand how modern applications establish and maintain identity. Un
 ---
 
 ### Topic 5: API Authentication Patterns — 🧠 Conceptual
+[[Topic-5_API-Authentication-Patterns|📁]]
 
 > [!TIP]
 > **Goal:** Identify how different API authentication mechanisms work and where each fails.
@@ -3425,6 +3442,7 @@ _Purpose: Understand how modern applications establish and maintain identity. Un
 ---
 
 ### Topic 6: Multi-Factor Authentication (MFA) Types & Weaknesses — 🧠 Conceptual
+[[Topic-6_MFA-Types-and-Weaknesses|📁]]
 
 > [!TIP]
 > **Goal:** Understand MFA mechanisms and their security properties before encountering MFA bypass attacks.
@@ -3609,6 +3627,7 @@ Using my virtualization platform, build a lab environment containing:
 ---
 
 ## Module 07: Web Technology Fundamentals
+[[Module-07_Web-Technology-Fundamentals|📁]]
 
 > [!NOTE]
 > **📚 Recommended Books for This Module**
@@ -3636,6 +3655,7 @@ _Understand the web from the ground up — how browsers communicate with servers
 > These tools are not optional. Every lab in Module 07 requires Burp Suite. I am not learning concepts to describe them — I am learning to observe them in live traffic.
 
 ### Topic 1: HTTP — The Protocol of the Web — 🧠 Conceptual
+[[Topic-1_HTTP-The-Protocol-of-the-Web|📁]]
 
 > [!TIP]
 > **Goal:** Understand every component of an HTTP request and response before I attempt to intercept or manipulate one.
@@ -3680,6 +3700,7 @@ _Understand the web from the ground up — how browsers communicate with servers
 ---
 
 ### Topic 2: Cookies, Sessions & Tokens — 🧠 Conceptual
+[[Topic-2_Cookies-Sessions-and-Tokens|📁]]
 
 > [!TIP]
 > **Goal:** Understand how web applications maintain state — because this is exactly what session hijacking attacks target.
@@ -3725,6 +3746,7 @@ _Understand the web from the ground up — how browsers communicate with servers
 ---
 
 ### Topic 3: Same-Origin Policy, CORS & Web Security Headers — 🧠 Conceptual
+[[Topic-3_SOP-CORS-and-Security-Headers|📁]]
 
 > [!TIP]
 > **Goal:** Understand the browser's core security boundary — and why attackers work so hard to bypass it.
@@ -3764,6 +3786,7 @@ _Understand the web from the ground up — how browsers communicate with servers
 ---
 
 ### Topic 4: Web Authentication Patterns — 🧠 Conceptual
+[[Topic-4_Web-Authentication-Patterns|📁]]
 
 > [!TIP]
 > **Goal:** Know how web applications prove identity — attackers break authentication by understanding exactly how these mechanisms work.
@@ -3791,6 +3814,7 @@ _Understand the web from the ground up — how browsers communicate with servers
 ---
 
 ### Topic 5: REST APIs, JSON & Modern Web Architecture — 🧠 Conceptual
+[[Topic-5_REST-APIs-JSON-and-Modern-Architecture|📁]]
 
 > [!TIP]
 > **Goal:** Understand the modern web architecture that most applications are built on — critical for Stage 2 enumeration and Stage 3 API security.
