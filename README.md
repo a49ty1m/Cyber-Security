@@ -39,13 +39,13 @@ This repository is an **active cyber-security engineering system** built around 
 
 ### System Overview
 
-| Area | Scope & Breakdown | Primary Hub |
-| :----------------------------- | :--------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------- |
-| 🗺️ **Master Roadmap** | 5 sequential execution stages covering 30 core modules + proof gates *(Optimized for Obsidian)* | [Roadmap/README.md](Roadmap/README.md) |
-| 🛠️ **Tool Mastery Directory** | 88 comprehensive tool checklists arranged into a 4-tier operational hierarchy | [Roadmap/Tools/README.md](Roadmap/Tools/README.md) |
-| 🧪 **Hands-On Labs** | Network exploitation, web security, Linux privilege escalation, and AD testing | [Lab/README.md](Lab/README.md) |
-| 📦 **Post-Hire Shelf** | 21 situational specializations (ICS/SCADA, Mobile, Web3, Forensics, Hardware, Automotive, Telecom, Advanced Internals) | [Roadmap/Shelf_Post-Hire.md](Roadmap/Shelf_Post-Hire.md) |
-| 📚 **Literature Mapping** | Exhaustive topic-by-topic cross-reference to primary security textbooks | [Roadmap/book_to_phase_map.md](Roadmap/book_to_phase_map.md) |
+| Area                           | Scope & Breakdown                                                                                                      | Primary Hub                                                                 |
+| :----------------------------- | :--------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------- |
+| 🗺️ **Master Roadmap**         | 5 sequential execution stages covering 30 core modules + proof gates *(Optimized for Obsidian)*                        | [Roadmap/README.md](Roadmap/README.md)                                      |
+| 🛠️ **Tool Mastery Directory** | 88 comprehensive tool checklists arranged into a 4-tier operational hierarchy                                          | [Roadmap/Tools/README.md](Roadmap/Tools/README.md)                          |
+| 🧪 **Hands-On Labs**           | Network exploitation, web security, Linux privilege escalation, and AD testing                                         | [Lab/README.md](Lab/README.md)                                              |
+| 📦 **Post-Hire Shelf**         | 21 situational specializations (ICS/SCADA, Mobile, Web3, Forensics, Hardware, Automotive, Telecom, Advanced Internals) | [Roadmap/Stage-Last_Shelf_Post-Hire](Roadmap/Stage-Last_Shelf_Post-Hire.md) |
+| 📚 **Literature Mapping**      | Exhaustive topic-by-topic cross-reference to primary security textbooks                                                | [Roadmap/book_to_phase_map.md](Roadmap/book_to_phase_map.md)                |
 
 ---
 
@@ -73,18 +73,18 @@ The repository features **88 structured tool guides** organized by tier in [Road
 
 | Tool | Focus & Purpose | Guide |
 | :----- | :---------------- | :-----: |
-| 🔌 **Netcat** | TCP/UDP swiss-army knife, port scanning, raw connections, reverse/bind shells | [Open Guide](Roadmap/Tools/Netcat.md) |
-| 🦈 **Wireshark** | Deep packet inspection, protocol analysis, credential extraction, PCAP forensics | [Open Guide](Roadmap/Tools/Wireshark.md) |
-| 🗺️ **Nmap** | Host discovery, port scanning, service versioning, OS detection, NSE scripts | [Open Guide](Roadmap/Tools/Nmap.md) |
-| 🔥 **Hashcat** | GPU-accelerated hash cracking, wordlist mutations, rule-based attacks, masks | [Open Guide](Roadmap/Tools/Hashcat.md) |
-| 🔓 **Hydra** | High-speed network logon cracking (SSH, FTP, SMB, RDP, HTTP, Form-based) | [Open Guide](Roadmap/Tools/Hydra.md) |
-| 🐉 **LinPEAS** | Automated Linux privilege escalation enumeration and configuration audit | [Open Guide](Roadmap/Tools/LinPEAS.md) |
-| 💀 **Metasploit** | Full-scale penetration testing framework, exploit execution, Meterpreter handlers | [Open Guide](Roadmap/Tools/Metasploit_Framework.md) |
-| 🕷️ **Burp Suite** | Web application proxy, Repeater, Intruder, vulnerability scanner, custom extensions | [Open Guide](Roadmap/Tools/Burp_Suite.md) |
-| 🩸 **BloodHound** | Active Directory attack path discovery, Six Degrees of Domain Admin, cypher queries | [Open Guide](Roadmap/Tools/BloodHound.md) |
-| 🐍 **Impacket** | Python AD offensive tooling (`secretsdump`, `GetUserSPNs`, `wmiexec`, `ntlmrelayx`) | [Open Guide](Roadmap/Tools/Impacket.md) |
+| 🔌 **Netcat** | TCP/UDP swiss-army knife, port scanning, raw connections, reverse/bind shells | [Open Guide](Roadmap/Tools/Tier-1_Core/Netcat.md) |
+| 🦈 **Wireshark** | Deep packet inspection, protocol analysis, credential extraction, PCAP forensics | [Open Guide](Roadmap/Tools/Tier-1_Core/Wireshark.md) |
+| 🗺️ **Nmap** | Host discovery, port scanning, service versioning, OS detection, NSE scripts | [Open Guide](Roadmap/Tools/Tier-1_Core/Nmap.md) |
+| 🔥 **Hashcat** | GPU-accelerated hash cracking, wordlist mutations, rule-based attacks, masks | [Open Guide](Roadmap/Tools/Tier-1_Core/Hashcat.md) |
+| 🔓 **Hydra** | High-speed network logon cracking (SSH, FTP, SMB, RDP, HTTP, Form-based) | [Open Guide](Roadmap/Tools/Tier-1_Core/Hydra.md) |
+| 🐉 **LinPEAS** | Automated Linux privilege escalation enumeration and configuration audit | [Open Guide](Roadmap/Tools/Tier-1_Core/LinPEAS.md) |
+| 💀 **Metasploit** | Full-scale penetration testing framework, exploit execution, Meterpreter handlers | [Open Guide](Roadmap/Tools/Tier-1_Core/Metasploit_Framework.md) |
+| 🕷️ **Burp Suite** | Web application proxy, Repeater, Intruder, vulnerability scanner, custom extensions | [Open Guide](Roadmap/Tools/Tier-1_Core/Burp_Suite.md) |
+| 🩸 **BloodHound** | Active Directory attack path discovery, Six Degrees of Domain Admin, cypher queries | [Open Guide](Roadmap/Tools/Tier-1_Core/BloodHound.md) |
+| 🐍 **Impacket** | Python AD offensive tooling (`secretsdump`, `GetUserSPNs`, `wmiexec`, `ntlmrelayx`) | [Open Guide](Roadmap/Tools/Tier-1_Core/Impacket.md) |
 
-> **Explore all 88 tools:** See [Roadmap/Tools/README.md](Roadmap/Tools/README.md) for **Tier 2 (Frequent — 22 tools)**, **Tier 3 (Situational — 27 tools)**, and **Tier 4 (Niche / Reference — 29 tools)**.
+> **Explore all 88 tools:** See [Roadmap/Tools/README.md](Roadmap/Tools/README.md) for **Tier 2 (Frequent — 44 tools)**, **Tier 3 (Situational — 26 tools)**, and **Tier 4 (Niche / Reference — 8 tools)**.
 
 ---
 
@@ -92,13 +92,14 @@ The repository features **88 structured tool guides** organized by tier in [Road
 
 Theory without execution is dead weight. All knowledge is validated against isolated virtual machine environments and targets.
 
-| Environment | Focus Area | Entry Point |
-| :------------ | :----------- | :-----------: |
-| 🐧 **Metasploitable 2** | Service enumeration, network-level exploitation, Linux post-exploitation | [109-Task Lab Guide](Lab/Metasploitable_2/TASK_LIST.md) |
-| 🌐 **OWASP Broken WebApps** | OWASP Top 10 hands-on practice, Burp Suite testing, web vulnerability analysis | [Web Security Lab](Lab/OWASP_Broken_WebApps/TASK_LIST.md) |
-| 🏰 **OverTheWire Bandit** | Command line fluency, SSH configuration, Linux permissions, pipeline mastery | [Bandit 0–33 Writeups](Lab/OverTheWire/Bandit/README.md) |
-| 🎯 **TryHackMe / Enterprise** | Network architectures, Windows incident investigation, target challenge rooms | [THM Notes & Scenarios](Lab/THM/) |
-| 📖 **Lab Methodology Guide** | Standardized lab workflow, capture requirements, and documentation rules | [Lab Guide](Lab/LAB_GUIDE.md) |
+| Environment                   | Focus Area                                                                     |                       Entry Point                        |
+| :---------------------------- | :----------------------------------------------------------------------------- | :------------------------------------------------------: |
+| 🐧 **Metasploitable 2**       | Service enumeration, network-level exploitation, Linux post-exploitation       |  [53-Task Lab Guide](Lab/Metasploitable_2/TASK_LIST.md)  |
+| 🌐 **OWASP Broken WebApps**   | OWASP Top 10 hands-on practice, Burp Suite testing, web vulnerability analysis | [50-Task Web Lab](Lab/OWASP_Broken_WebApps/TASK_LIST.md) |
+| 🏰 **OverTheWire Bandit**     | Command line fluency, SSH configuration, Linux permissions, pipeline mastery   | [Bandit 0–34 Tracker](Lab/OverTheWire/Bandit/README.md)  |
+| 🕸️ **OverTheWire Natas**     | Web security, HTTP, PHP source review, cookies, injection                      |  [Natas 0–34 Tracker](Lab/OverTheWire/Natas/README.md)   |
+| 🎯 **TryHackMe / Enterprise** | Network architectures, Windows incident investigation, target challenge rooms  |            [THM Notes & Scenarios](Lab/THM/)             |
+| 📖 **Lab Methodology Guide**  | Standardized lab workflow, capture requirements, and documentation rules       |              [Lab Guide](Lab/LAB_GUIDE.md)               |
 
 ---
 
@@ -107,28 +108,42 @@ Theory without execution is dead weight. All knowledge is validated against isol
 ```
 Cyber-Security/
 ├── Lab/                                      # Isolated practice environments & challenge writeups
+│   ├── README.md                             # Lab hub & recommended execution order
 │   ├── LAB_GUIDE.md                          # Standardized lab execution & writeup methodology
-│   ├── Metasploitable_2/                     # Network exploitation lab (109 verified tasks)
-│   ├── OWASP_Broken_WebApps/                 # Web application vulnerability curriculum
-│   ├── OverTheWire/Bandit/                   # Linux CLI wargame (Levels 0–33 complete)
-│   └── THM/                                  # TryHackMe machines & Windows incident rooms
+│   ├── Metasploitable_2/                     # Network exploitation lab (53 core tasks)
+│   ├── OWASP_Broken_WebApps/                 # Web application vulnerability curriculum (50 core tasks)
+│   ├── OverTheWire/                          # OverTheWire wargames index & tracks
+│   │   ├── README.md                         # Wargames hub
+│   │   ├── Bandit/                           # Linux CLI wargame (Levels 0–34; 0–18 complete)
+│   │   └── Natas/                            # Web security wargame (Levels 0–34)
+│   └── THM/                                  # TryHackMe machines, Hacker Holiday & Windows Incident Surface
+│
+├── Projects+Extras/                          # Builds, setup guides & Linux references
+│   ├── README.md                             # Master project guide & mini-project index
+│   ├── Kali_Setup_in_KVM.md                  # KVM virtual lab setup guide
+│   ├── linux-Commands.md                     # Linux CLI reference
+│   ├── Linux_Knowledge.md                    # Linux administration notes
+│   ├── Key_logger/                           # Educational keylogger PoC (stub)
+│   ├── password-checker/                     # Password checker data & tests
+│   └── Password_Strength_Checker/            # Password strength checker project
 │
 ├── Roadmap/                                  # Master Roadmap & Curriculum Engine
 │   ├── README.md                             # Execution order, stage timelines & topic mapping
+│   ├── Topic-Breakdown.md                    # Detailed curriculum topic breakdown
 │   ├── Stage-1_Foundation.md                 # Modules 01–07: Architecture, OS, Network, Crypto
 │   ├── Stage-2_Offense-I.md                  # Modules 08–13: Recon, Scanning, Enum, Exploitation
 │   ├── Stage-3_Web-and-App-Sec.md            # Modules 14–18: Web/API Security & Defensive Tracks
 │   ├── Stage-4_Enterprise.md                 # Modules 19–26: Active Directory, Cloud, Containers
 │   ├── Stage-5_Specialized.md                # Modules 27–30: Exploit Dev, AI Red Team, Tradecraft
-│   ├── Shelf_Post-Hire.md                    # Modules S01–S21: Post-hire specialization library
+│   ├── Stage-Last_Shelf_Post-Hire.md         # Modules S01–S21: Post-hire specialization library
 │   ├── book_to_phase_map.md                  # Comprehensive textbook-to-stage study crosswalk
 │   ├── Prompt_to_Learn.md                    # Self-prompting and active recall framework
 │   └── Tools/                                # 88 Tool Mastery Guides (Tiers 1–4)
 │       ├── README.md                         # Tool directory index & tier matrix
-│       ├── Nmap.md, Wireshark.md, ...        # Tier 1: Core tools
-│       ├── Amass.md, Gobuster.md, ...        # Tier 2: Frequent tools
-│       ├── Pacu.md, Sysmon.md, ...           # Tier 3: Situational tools
-│       └── APKTool.md, Aircrack-ng.md, ...   # Tier 4: Niche & reference tools
+│       ├── Tier-1_Core/                      # 10 core tools (Nmap.md, Wireshark.md, ...)
+│       ├── Tier-2_Frequent/                  # 44 frequent tools + notes (Amass.md, Gobuster.md, ...)
+│       ├── Tier-3_Situational/               # 26 situational tools + notes (Sysmon.md, OWASP_ZAP.md, ...)
+│       └── Tier-4_Niche/                     # 8 niche & reference tools + notes (hping3.md, Ettercap.md, ...)
 │
 └── README.md                                 # ← Main portfolio hub
 ```
