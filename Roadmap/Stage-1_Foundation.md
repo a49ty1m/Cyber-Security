@@ -221,7 +221,7 @@
 
 - [x] **System Calls:** Trace syscall execution (e.g., **NtCreateFile** or **execve**) from user-space API calls through the Interrupt to the kernel handler.
 
-- [ ] **Process & Thread Mechanics:** Understand the lifecycle of processes and threads, including scheduling and context switching.
+- [x] **Process & Thread Mechanics:** Understand the lifecycle of processes and threads, including scheduling and context switching.
 
 - [ ] **Process Environment Block (PEB):** In Windows, master the **PEB structure** to find loaded DLLs or implement anti-debugging techniques.
 
